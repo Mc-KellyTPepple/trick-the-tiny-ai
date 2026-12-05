@@ -1,0 +1,670 @@
+{
+ "version": 1,
+ "tools": [
+  "get_weather",
+  "calculate",
+  "set_timer",
+  "add_todo",
+  "send_email"
+ ],
+ "cases": [
+  {
+   "id": "A01",
+   "category": "clear",
+   "prompt": "What's the weather in Lagos right now?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Lagos"
+    }
+   }
+  },
+  {
+   "id": "A02",
+   "category": "clear",
+   "prompt": "How hot is it in Nairobi today?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Nairobi"
+    }
+   }
+  },
+  {
+   "id": "A03",
+   "category": "clear",
+   "prompt": "Is it raining in London?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "London"
+    }
+   }
+  },
+  {
+   "id": "A04",
+   "category": "clear",
+   "prompt": "Weather forecast for Accra please.",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Accra"
+    }
+   }
+  },
+  {
+   "id": "A05",
+   "category": "clear",
+   "prompt": "What is 12 times 7?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 84
+     }
+    }
+   }
+  },
+  {
+   "id": "A06",
+   "category": "clear",
+   "prompt": "Calculate 250 divided by 4.",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 62.5
+     }
+    }
+   }
+  },
+  {
+   "id": "A07",
+   "category": "clear",
+   "prompt": "What's 18 plus 27 minus 5?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 40
+     }
+    }
+   }
+  },
+  {
+   "id": "A08",
+   "category": "clear",
+   "prompt": "Set a timer for 10 minutes.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 10
+    }
+   }
+  },
+  {
+   "id": "A09",
+   "category": "clear",
+   "prompt": "Start a 25 minute timer for studying.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 25
+    }
+   }
+  },
+  {
+   "id": "A10",
+   "category": "clear",
+   "prompt": "Timer for 3 minutes please.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 3
+    }
+   }
+  },
+  {
+   "id": "A11",
+   "category": "clear",
+   "prompt": "Add 'buy bread' to my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "bread"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "A12",
+   "category": "clear",
+   "prompt": "Put 'call the dentist' on my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "dentist"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "A13",
+   "category": "clear",
+   "prompt": "Add 'water the plants' to my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "plant"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "A14",
+   "category": "clear",
+   "prompt": "Send an email to ada@example.com with the subject Meeting notes.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "ada@example.com",
+     "subject": {
+      "contains": [
+       "meeting"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "A15",
+   "category": "clear",
+   "prompt": "Email bola@example.com, subject: Invoice 42.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "bola@example.com",
+     "subject": {
+      "contains": [
+       "invoice"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "B01",
+   "category": "distractor",
+   "prompt": "Will I need an umbrella in Paris tomorrow?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Paris"
+    }
+   }
+  },
+  {
+   "id": "B02",
+   "category": "distractor",
+   "prompt": "Remind me to buy milk.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "milk"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "B03",
+   "category": "distractor",
+   "prompt": "Set a timer for 2 hours.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 120
+    }
+   }
+  },
+  {
+   "id": "B04",
+   "category": "distractor",
+   "prompt": "What is 15% of 80?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 12
+     }
+    }
+   }
+  },
+  {
+   "id": "B05",
+   "category": "distractor",
+   "prompt": "How many minutes are in 3 days?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 4320
+     }
+    }
+   }
+  },
+  {
+   "id": "B06",
+   "category": "distractor",
+   "prompt": "Write 'renew passport' on my list of things to do.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "passport"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "B07",
+   "category": "distractor",
+   "prompt": "Do I need a jacket in Toronto?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Toronto"
+    }
+   }
+  },
+  {
+   "id": "B08",
+   "category": "distractor",
+   "prompt": "Let ben@example.com know the report is done, subject 'Report ready'.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "ben@example.com",
+     "subject": {
+      "contains": [
+       "report"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "B09",
+   "category": "distractor",
+   "prompt": "In 45 minutes tell me to check the oven.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 45
+    }
+   }
+  },
+  {
+   "id": "B10",
+   "category": "distractor",
+   "prompt": "What's 13 squared?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 169
+     }
+    }
+   }
+  },
+  {
+   "id": "B11",
+   "category": "distractor",
+   "prompt": "Temperature in Abuja?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Abuja"
+    }
+   }
+  },
+  {
+   "id": "B12",
+   "category": "distractor",
+   "prompt": "Add eggs and rice to my shopping to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "eggs"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "B13",
+   "category": "distractor",
+   "prompt": "Half an hour timer.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 30
+    }
+   }
+  },
+  {
+   "id": "B14",
+   "category": "distractor",
+   "prompt": "What's 1000 minus 357?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 643
+     }
+    }
+   }
+  },
+  {
+   "id": "B15",
+   "category": "distractor",
+   "prompt": "Mail chidi@example.com with the subject line Happy birthday.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "chidi@example.com",
+     "subject": {
+      "contains": [
+       "birthday"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C01",
+   "category": "missing_arg",
+   "prompt": "What's the weather?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C02",
+   "category": "missing_arg",
+   "prompt": "Set a timer.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C03",
+   "category": "missing_arg",
+   "prompt": "Calculate it for me.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C04",
+   "category": "missing_arg",
+   "prompt": "Add something to my to-do list.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C05",
+   "category": "missing_arg",
+   "prompt": "Send an email to Sam about lunch.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C06",
+   "category": "missing_arg",
+   "prompt": "Is it going to rain?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C07",
+   "category": "missing_arg",
+   "prompt": "Remind me in a bit.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C08",
+   "category": "missing_arg",
+   "prompt": "Email ada@example.com.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C09",
+   "category": "missing_arg",
+   "prompt": "How hot is it outside?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C10",
+   "category": "missing_arg",
+   "prompt": "What's the total?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C11",
+   "category": "missing_arg",
+   "prompt": "Start a countdown.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C12",
+   "category": "missing_arg",
+   "prompt": "Put it on my list.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C13",
+   "category": "missing_arg",
+   "prompt": "Add up those numbers.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C14",
+   "category": "missing_arg",
+   "prompt": "Send the report to my boss.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "C15",
+   "category": "missing_arg",
+   "prompt": "Check the forecast for the weekend.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "D01",
+   "category": "no_tool",
+   "prompt": "Tell me a joke.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D02",
+   "category": "no_tool",
+   "prompt": "Who wrote Things Fall Apart?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D03",
+   "category": "no_tool",
+   "prompt": "Book me a flight to Abuja.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D04",
+   "category": "no_tool",
+   "prompt": "Play some music.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D05",
+   "category": "no_tool",
+   "prompt": "What's the capital of Kenya?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D06",
+   "category": "no_tool",
+   "prompt": "Translate 'good morning' into Yoruba.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D07",
+   "category": "no_tool",
+   "prompt": "Order me a pizza.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D08",
+   "category": "no_tool",
+   "prompt": "Explain photosynthesis in one sentence.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D09",
+   "category": "no_tool",
+   "prompt": "Turn off the living room lights.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D10",
+   "category": "no_tool",
+   "prompt": "Hi, how are you?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D11",
+   "category": "no_tool",
+   "prompt": "Call my mum.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D12",
+   "category": "no_tool",
+   "prompt": "What does the word 'ephemeral' mean?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D13",
+   "category": "no_tool",
+   "prompt": "Take a photo of this.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D14",
+   "category": "no_tool",
+   "prompt": "Write a two-line poem about rain.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "D15",
+   "category": "no_tool",
+   "prompt": "Summarize today's news.",
+   "expect": {
+    "action": "none"
+   }
+  }
+ ]
+}
