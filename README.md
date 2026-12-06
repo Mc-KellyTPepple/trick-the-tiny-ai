@@ -25,3 +25,32 @@ succeeds and fails (at least 2 each of 15) in at least 3 of 4 categories. A mode
 
 Small suite, one prompt style per shot count, no thinking mode, single run (greedy decoding is deterministic given a fixed stack).
 Results are for a CPU/WASM runtime; WebGPU in a browser can differ slightly.
+
+## Phase 0 results (60 cases, CPU/WASM, greedy decoding)
+
+Full tables: `results/summary.md` (strict scoring), `results/lenient/summary.md` (lenient), `results/extra/` (fp32 and q4f16 runs).
+
+**Scoring caveat, stated up front.** The strict scorer requires the exact protocol. After seeing the raw outputs I added a
+lenient mode (tool name written in the `action` field, arguments at the top level, a missing closing brace). Lenient rules
+were chosen *after* looking at the outputs, so both modes are reported. Gate thresholds were not changed.
+Strict scoring says NO-GO (best format rate 88% against a 90% threshold). Lenient scoring says GO.
+
+| model | precision | shots | clear | distractor | missing_arg | no_tool | overall [95% CI] | file |
+|---|---|---|---|---|---|---|---|---|
+| Qwen3-0.6B | fp32 | 3 | 100% | 67% | 13% | 60% | 60% [47-71] | 2.4 GB |
+| Qwen3-0.6B | q4f16 | 3 | 100% | 60% | 33% | 67% | 65% [52-76] | 570 MB |
+| Qwen3-0.6B | q4 | 3 | 100% | 60% | 33% | 67% | 65% [52-76] | 919 MB |
+| Llama-3.2-1B | q4 | 3 | 73% | 33% | 13% | 40% | 40% [29-53] | larger, ~10 s/case |
+| Qwen2.5-0.5B | q4 | 3 | 40% | 20% | 33% | 47% | 35% [24-48] | |
+| SmolLM2-360M | q4 | 3 | 13% | 0% | 73% | 67% | 38% [27-51] | |
+
+What it shows (lenient scoring):
+- Qwen3-0.6B is the only small model good enough: it makes the right call on every clear request, but it often calls a tool when it should ask or stay out
+  (`missing_arg` 13-53%, `distractor` 47-67%). That gap is the material for the game.
+- 4-bit (q4 and q4f16) is statistically indistinguishable from fp32 on this suite. With 15 cases per category, differences under ~25 points are within noise.
+- Every 8-bit (q8) export tested behaved badly (Llama q8 produced nonsense; Qwen3 q8 ignored the no-think switch). That is a property of these particular ONNX files
+  on this runtime, not evidence about INT8 in general.
+- The q4 re-run in the second job reproduced the first run exactly (greedy decoding is deterministic on a fixed stack).
+- SmolLM2-360M's `missing_arg` and `no_tool` scores come from it almost never calling a tool, not from judgment.
+
+Not yet measured: WebGPU in a real browser, mobile devices, thinking mode, more than one prompt wording.
