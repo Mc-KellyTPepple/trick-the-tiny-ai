@@ -1,0 +1,35 @@
+name: sitecheck
+on:
+  workflow_dispatch:
+    inputs:
+      base:
+        description: Site URL to photograph
+        default: https://mckelly-pepple.vercel.app
+
+permissions:
+  contents: write
+
+jobs:
+  shoot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node site/shoot.js
+        env:
+          BASE: ${{ inputs.base }}
+      - name: Commit screenshots
+        run: |
+          git config user.name "sitecheck"
+          git config user.email "sitecheck@users.noreply.github.com"
+          git add site-shots
+          git stash --include-untracked -q || true
+          git pull --rebase -q origin main || true
+          git stash pop -q || true
+          git add site-shots
+          git commit -m "sitecheck: screenshots [skip ci]" || echo "nothing to commit"
+          git push origin HEAD:main

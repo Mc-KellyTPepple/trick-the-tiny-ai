@@ -1,0 +1,51 @@
+// Screenshots the live portfolio so it can be reviewed. Only pages that never call the
+// free Render servers are visited (demo pages are excluded on purpose: loading them can wake a server).
+import { chromium } from "playwright";
+import fs from "node:fs";
+
+const BASE = process.env.BASE || "https://mckelly-pepple.vercel.app";
+const OUT = "site-shots";
+const PAGES = [["home", "/"], ["game", "/trick-the-tiny-ai"], ["writeup", "/trick-the-tiny-ai/write-up"], ["reliability", "/reliability"]];
+const VIEWS = [["desktop", { width: 1280, height: 900 }], ["mobile", { width: 390, height: 844 }]];
+fs.rmSync(OUT, { recursive: true, force: true });
+fs.mkdirSync(OUT, { recursive: true });
+
+const report = { base: BASE, at: new Date().toISOString(), pages: [] };
+const browser = await chromium.launch();
+for (const [vname, vp] of VIEWS) {
+  for (const scheme of ["light", "dark"]) {
+    if (vname === "mobile" && scheme === "dark") continue;
+    if (vname === "desktop" && scheme === "dark") continue;
+    const ctx = await browser.newContext({ viewport: vp, colorScheme: scheme, deviceScaleFactor: 1 });
+    for (const [name, path] of PAGES) {
+      const page = await ctx.newPage();
+      const errors = [], failed = [];
+      page.on("console", (m) => { if (m.type() === "error") errors.push(m.text().slice(0, 300)); });
+      page.on("pageerror", (e) => errors.push("pageerror: " + String(e).slice(0, 300)));
+      page.on("requestfailed", (r) => failed.push(r.url().slice(0, 200)));
+      const resp = await page.goto(BASE + path, { waitUntil: "networkidle", timeout: 60000 });
+      await page.waitForTimeout(1500);
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      const file = `${name}-${vname}-${scheme}.jpg`;
+      await page.screenshot({ path: `${OUT}/${file}`, fullPage: true, type: "jpeg", quality: 72 });
+      const entry = { page: path, view: vname, scheme, status: resp.status(), overflowPx: overflow, errors, failed, file };
+      if (name === "game") {
+        entry.gameStarted = await page.evaluate(() => !!document.querySelector("#tinyGame .tg-request"));
+        if (entry.gameStarted) {
+          await page.click(".tg-opt >> nth=0");
+          await page.waitForSelector(".tg-result", { timeout: 5000 }).catch(() => {});
+          await page.locator("#tinyGame").screenshot({ path: `${OUT}/game-after-guess-${vname}-${scheme}.jpg`, type: "jpeg", quality: 80 });
+        }
+      }
+      if (name === "home") {
+        entry.links = await page.$$eval("a[href^='/']", (as) => [...new Set(as.map((a) => a.getAttribute("href")))].slice(0, 60));
+      }
+      report.pages.push(entry);
+      await page.close();
+    }
+    await ctx.close();
+  }
+}
+await browser.close();
+fs.writeFileSync(`${OUT}/report.json`, JSON.stringify(report, null, 1));
+console.log(JSON.stringify(report.pages.map((p) => ({ p: p.page, v: p.view, s: p.status, o: p.overflowPx, e: p.errors.length, f: p.failed.length, g: p.gameStarted })), null, 0));
