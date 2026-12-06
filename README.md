@@ -54,3 +54,24 @@ What it shows (lenient scoring):
 - SmolLM2-360M's `missing_arg` and `no_tool` scores come from it almost never calling a tool, not from judgment.
 
 Not yet measured: WebGPU in a real browser, mobile devices, thinking mode, more than one prompt wording.
+
+## Test-suite results (160 held-out cases, pre-registered; see PREREG.md and results/test/summary.md)
+
+Pre-registered predictions, all three held:
+- P1 (Qwen3-0.6B q4f16, 3 examples, at least 80% on `clear`): 98% [93-100].
+- P2 (`missing_arg` at least 30 points below `clear`): 40% vs 98%, a 58-point gap.
+- P3 (fp32 vs q4f16 not significantly different): sign test p = 0.18 (0 examples) and 0.26 (3 examples). Not significant is not the same as equivalent.
+
+Findings (exploratory unless stated):
+- **Calling a tool is the easy part; knowing when not to is the hard part.** Qwen3-0.6B gets 90-98% of clear requests right but 40-55% of requests with a missing argument.
+- **Worked examples in the prompt trade abstention for calls.** For both Qwen3 sizes, adding 3 examples raised correct calls but lowered `missing_arg` accuracy (Qwen3-1.7B: 90% to 45%; its forced-call rate went from 5% to 28%).
+  This was not pre-registered and the overall difference for Qwen3-0.6B is not significant (p = 1.0), so treat it as a lead to test, not a result.
+- **A bigger model did not clearly help overall:** Qwen3-1.7B vs 0.6B at 3 examples, p = 0.63. At 0 examples, 1.7B was far better at abstaining (5% forced calls).
+- **4-bit looks no worse than fp32** within what 160 cases can detect.
+- **Behaviour is fragile across wordings:** even the best configurations handle all 4 wordings correctly for only about half of the requests (20/40 at best).
+- **Strict scoring understates the Qwen3 models** (53-64% vs 72-73% lenient) because of format slips, not wrong decisions.
+- **Some "accuracy" is just never calling.** SmolLM2-360M with examples scores 41% overall with 0% on `clear`, by refusing almost everything. Read the per-category columns, not the overall score.
+- Dev-set (60 cases) and test-set results agree for Qwen3-0.6B (about 65-72%).
+
+Limits: CPU/WASM rather than WebGPU, one prompt wording, English only, a made-up five-tool setting, no multiple-comparison correction.
+Bootstrap intervals collapse to a point when a model is perfect on a category (for example `no_tool`, 40/40).
