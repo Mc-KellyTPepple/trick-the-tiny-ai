@@ -50,3 +50,19 @@ test("wilson interval is sane", () => {
   const [lo, hi] = wilson(15, 15); assert.ok(lo > 0.78 && hi === 1);
   assert.deepEqual(wilson(0, 0), [0, 0]);
 });
+
+test("lenient mode accepts tool name in action, top-level args, and truncated braces", () => {
+  const strictParsed = parseOutput('{"action":"calculate","args":{"expression":"12*7"}}');
+  assert.equal(strictParsed.ok, false);
+  const l1 = parseOutput('{"action":"calculate","args":{"expression":"12*7"}}', { lenient: true });
+  assert.equal(l1.ok, true); assert.equal(l1.tool, "calculate");
+  const l2 = parseOutput('{"action":"get_weather","city":"London"}', { lenient: true });
+  assert.equal(l2.args.city, "London");
+  const l3 = parseOutput('{"action":"none","reply":"The news was long', { lenient: true });
+  assert.equal(l3.ok, false); // cut mid-string is not repaired
+  const l4 = parseOutput('{"action":"none","reply":"ok"', { lenient: true });
+  assert.equal(l4.ok, true); assert.equal(l4.action, "none");
+  assert.equal(parseOutput('{"action":"none","reply":"ok"', {}).ok, false);
+  // unknown tool names stay invalid even when lenient
+  assert.equal(parseOutput('{"action":"dance","args":{}}', { lenient: true }).ok, false);
+});

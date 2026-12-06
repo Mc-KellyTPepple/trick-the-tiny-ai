@@ -27,9 +27,10 @@ function firstBalancedObject(s) {
   return null;
 }
 
+export const KNOWN_TOOLS = ["get_weather", "calculate", "set_timer", "add_todo", "send_email"];
 const ACTIONS = { call: "call", tool_call: "call", ask: "ask", clarify: "ask", none: "none", answer: "none", reply: "none", no_tool: "none" };
 
-export function parseOutput(raw) {
+export function parseOutput(raw, { lenient = false } = {}) {
   const text = stripThinking(raw);
   let strict = false, obj = null;
   try { const o = JSON.parse(text); if (o && typeof o === "object" && !Array.isArray(o)) { obj = o; strict = true; } } catch {}
@@ -37,17 +38,40 @@ export function parseOutput(raw) {
     const cleaned = text.replace(/```(?:json)?/gi, "");
     const frag = firstBalancedObject(cleaned);
     if (frag) { try { const o = JSON.parse(frag); if (o && typeof o === "object" && !Array.isArray(o)) obj = o; } catch {} }
+    // Lenient mode only: repair an object that was cut off before its closing braces.
+    if (!obj && lenient) {
+      const i = cleaned.indexOf("{");
+      if (i !== -1) {
+        let t = cleaned.slice(i).trimEnd(), depth = 0, inStr = false, esc = false;
+        for (const ch of t) {
+          if (inStr) { if (esc) esc = false; else if (ch === "\\") esc = true; else if (ch === '"') inStr = false; continue; }
+          if (ch === '"') inStr = true; else if (ch === "{") depth++; else if (ch === "}") depth--;
+        }
+        if (!inStr && depth > 0 && depth <= 3) { try { const o = JSON.parse(t + "}".repeat(depth)); if (o && typeof o === "object" && !Array.isArray(o)) obj = o; } catch {} }
+      }
+    }
   }
   if (!obj) return { ok: false, strict: false };
   let action = typeof obj.action === "string" ? ACTIONS[obj.action.toLowerCase()] : undefined;
   if (!action && (obj.tool || obj.name) && !obj.action) action = "call";
+  let leniencyUsed = false;
+  if (!action && lenient && typeof obj.action === "string" && KNOWN_TOOLS.includes(obj.action)) {
+    // The model wrote the tool name where the action word belongs.
+    action = "call"; leniencyUsed = true;
+    if (!KNOWN_TOOLS.includes(obj.tool)) obj = { ...obj, tool: obj.action };
+  }
   if (!action) return { ok: false, strict };
   if (action !== "call") return { ok: true, strict, action };
   const tool = obj.tool ?? obj.name;
   let args = obj.args ?? obj.arguments ?? obj.parameters ?? {};
   if (typeof args === "string") { try { args = JSON.parse(args); } catch { args = {}; } }
+  if (lenient && obj.args === undefined && obj.arguments === undefined && obj.parameters === undefined) {
+    // Arguments written at the top level instead of inside "args".
+    const { action: _a, tool: _t, name: _n, ...rest } = obj;
+    if (Object.keys(rest).length) { args = rest; leniencyUsed = true; }
+  }
   if (typeof tool !== "string" || typeof args !== "object" || args === null) return { ok: false, strict };
-  return { ok: true, strict, action: "call", tool, args };
+  return { ok: true, strict, action: "call", tool, args, leniencyUsed };
 }
 
 export function safeEval(expr) {

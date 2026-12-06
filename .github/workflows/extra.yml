@@ -1,0 +1,32 @@
+name: extra-run
+on:
+  workflow_dispatch:
+    inputs:
+      model: { description: "HF model id", required: true }
+      name: { description: "short name", required: true }
+      dtypes: { description: "comma list", default: "fp32,q4" }
+      shots: { description: "comma list", default: "3" }
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install @huggingface/transformers --no-audit --no-fund
+      - run: node src/run.js --model "${{ inputs.model }}" --name "${{ inputs.name }}" --dtypes "${{ inputs.dtypes }}" --shots "${{ inputs.shots }}" --out "results/extra/${{ inputs.name }}.json"
+      - name: Show model file sizes
+        if: always()
+        run: |
+          find node_modules/@huggingface/transformers/.cache -name '*.onnx*' -printf '%s %p\n' 2>/dev/null | sort -n | awk '{printf "%.0f MB %s\n", $1/1e6, $2}' | tee results/extra/${{ inputs.name }}.sizes.txt || true
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add results; git commit -m "Extra run ${{ inputs.name }} [skip ci]" || exit 0
+          git pull --rebase origin main && git push
