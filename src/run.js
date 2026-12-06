@@ -17,8 +17,11 @@ const maxNew = Number(args["max-new-tokens"] || 80);
 const limit = args.limit ? Number(args.limit) : Infinity;
 const mock = args.mock || null;
 
-const suite = JSON.parse(fs.readFileSync(new URL("../data/cases.json", import.meta.url)));
+const suitePath = args.suite || "data/cases.json";
+const suite = JSON.parse(fs.readFileSync(path.resolve(suitePath)));
 const cases = suite.cases.slice(0, limit);
+// Pre-registered scoring for the test suite: lenient parsing is primary, strict is reported alongside.
+const LENIENT = String(args.scoring || (suitePath.includes('test') ? 'lenient' : 'strict')) === 'lenient';
 
 function mockReply(c, kind) {
   const e = c.expect;
@@ -40,7 +43,7 @@ async function makeGenerator(dtype) {
   env.allowLocalModels = false;
   const gen = await pipeline("text-generation", model, { dtype, device: "cpu" });
   return async (messages) => {
-    const o = await gen(messages, { max_new_tokens: maxNew, do_sample: false, return_full_text: false });
+    const o = await gen(messages, { max_new_tokens: maxNew, suite: suitePath, scoring: LENIENT ? 'lenient' : 'strict', suite_version: suite.version, do_sample: false, return_full_text: false });
     let g = o[0].generated_text;
     if (Array.isArray(g)) g = g[g.length - 1]?.content ?? "";
     return { text: String(g), tokens: null };
@@ -51,7 +54,7 @@ function pkgVersion() {
   try { return createRequire(import.meta.url)("@huggingface/transformers/package.json").version; } catch { return null; }
 }
 
-const result = { meta: { model, name, mock, node: process.version, transformers: pkgVersion(), max_new_tokens: maxNew, date: new Date().toISOString(), cases: cases.length }, configs: [] };
+const result = { meta: { model, name, mock, node: process.version, transformers: pkgVersion(), max_new_tokens: maxNew, suite: suitePath, scoring: LENIENT ? 'lenient' : 'strict', suite_version: suite.version, date: new Date().toISOString(), cases: cases.length }, configs: [] };
 fs.mkdirSync(path.dirname(out), { recursive: true });
 
 for (const dtype of dtypes) {
@@ -65,9 +68,10 @@ for (const dtype of dtypes) {
       let text = "", err = null;
       try { ({ text } = await generate(buildMessages(c.prompt, shots, { noThink: /qwen3/i.test(model) }), c)); } catch (e) { err = String(e.message).slice(0, 200); }
       const ms = Date.now() - t0;
-      const parsed = parseOutput(text);
+      const parsed = parseOutput(text, { lenient: LENIENT });
       const s = scoreCase(c, parsed);
-      records.push({ id: c.id, category: c.category, prompt: c.prompt, raw: text.slice(0, 400), error: err, strict: !!parsed.strict, parsed_ok: !!parsed.ok, action: parsed.action ?? null, tool: parsed.tool ?? null, args: parsed.args ?? null, ...s, ms });
+      const sp = parseOutput(text), ss = scoreCase(c, sp);
+      records.push({ id: c.id, group: c.group ?? null, category: c.category, prompt: c.prompt, raw: text.slice(0, 800), correct_strict: ss.correct, outcome_strict: ss.outcome, error: err, strict: !!parsed.strict, parsed_ok: !!parsed.ok, action: parsed.action ?? null, tool: parsed.tool ?? null, args: parsed.args ?? null, ...s, ms });
     }
     const summary = summarize(records);
     result.configs.push({ dtype, shots, summary, gate: gate(summary), records });

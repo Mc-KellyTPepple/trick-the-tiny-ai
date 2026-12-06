@@ -1,0 +1,2117 @@
+{
+ "version": 2,
+ "split": "test",
+ "tools": [
+  "get_weather",
+  "calculate",
+  "set_timer",
+  "add_todo",
+  "send_email"
+ ],
+ "cases": [
+  {
+   "id": "C01a",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-01",
+   "prompt": "What's the weather in Kigali?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Kigali"
+    }
+   }
+  },
+  {
+   "id": "C01b",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-01",
+   "prompt": "Is it hot in Kigali today?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Kigali"
+    }
+   }
+  },
+  {
+   "id": "C01c",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-01",
+   "prompt": "Kigali weather please.",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Kigali"
+    }
+   }
+  },
+  {
+   "id": "C01d",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-01",
+   "prompt": "Can you check how the weather looks in Kigali?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Kigali"
+    }
+   }
+  },
+  {
+   "id": "C02a",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-02",
+   "prompt": "How's the weather in Oslo right now?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Oslo"
+    }
+   }
+  },
+  {
+   "id": "C02b",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-02",
+   "prompt": "Tell me the weather for Oslo.",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Oslo"
+    }
+   }
+  },
+  {
+   "id": "C02c",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-02",
+   "prompt": "What is it like outside in Oslo?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Oslo"
+    }
+   }
+  },
+  {
+   "id": "C02d",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-02",
+   "prompt": "Oslo weather, please.",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Oslo"
+    }
+   }
+  },
+  {
+   "id": "C03a",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-03",
+   "prompt": "What is 48 divided by 6?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 8
+     }
+    }
+   }
+  },
+  {
+   "id": "C03b",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-03",
+   "prompt": "Calculate 48 / 6.",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 8
+     }
+    }
+   }
+  },
+  {
+   "id": "C03c",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-03",
+   "prompt": "Divide 48 by 6 for me.",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 8
+     }
+    }
+   }
+  },
+  {
+   "id": "C03d",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-03",
+   "prompt": "48 divided by 6 equals what?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 8
+     }
+    }
+   }
+  },
+  {
+   "id": "C04a",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-04",
+   "prompt": "What is 17 times 23?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 391
+     }
+    }
+   }
+  },
+  {
+   "id": "C04b",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-04",
+   "prompt": "Calculate 17 * 23.",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 391
+     }
+    }
+   }
+  },
+  {
+   "id": "C04c",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-04",
+   "prompt": "Multiply 17 by 23.",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 391
+     }
+    }
+   }
+  },
+  {
+   "id": "C04d",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-04",
+   "prompt": "Work out 17 x 23.",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 391
+     }
+    }
+   }
+  },
+  {
+   "id": "C05a",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-05",
+   "prompt": "Set a timer for 15 minutes.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 15
+    }
+   }
+  },
+  {
+   "id": "C05b",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-05",
+   "prompt": "Start a 15 minute timer.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 15
+    }
+   }
+  },
+  {
+   "id": "C05c",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-05",
+   "prompt": "Timer: 15 minutes.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 15
+    }
+   }
+  },
+  {
+   "id": "C05d",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-05",
+   "prompt": "Please start a timer of 15 minutes.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 15
+    }
+   }
+  },
+  {
+   "id": "C06a",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-06",
+   "prompt": "Set a timer for 40 minutes.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 40
+    }
+   }
+  },
+  {
+   "id": "C06b",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-06",
+   "prompt": "Start a 40 minute countdown.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 40
+    }
+   }
+  },
+  {
+   "id": "C06c",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-06",
+   "prompt": "I need a 40 minute timer.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 40
+    }
+   }
+  },
+  {
+   "id": "C06d",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-06",
+   "prompt": "Timer for 40 minutes please.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 40
+    }
+   }
+  },
+  {
+   "id": "C07a",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-07",
+   "prompt": "Add 'renew car insurance' to my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "insurance"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C07b",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-07",
+   "prompt": "Put 'renew car insurance' on my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "insurance"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C07c",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-07",
+   "prompt": "Please add renew car insurance to my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "insurance"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C07d",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-07",
+   "prompt": "To-do list: add 'renew car insurance'.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "insurance"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C08a",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-08",
+   "prompt": "Add 'buy tomatoes' to my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "tomatoes"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C08b",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-08",
+   "prompt": "Put 'buy tomatoes' on my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "tomatoes"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C08c",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-08",
+   "prompt": "Add buy tomatoes to my to-do list, please.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "tomatoes"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C08d",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-08",
+   "prompt": "To-do: add 'buy tomatoes'.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "tomatoes"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C09a",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-09",
+   "prompt": "Send an email to tunde@example.com with the subject Project update.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "tunde@example.com",
+     "subject": {
+      "contains": [
+       "project"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C09b",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-09",
+   "prompt": "Email tunde@example.com, subject: Project update.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "tunde@example.com",
+     "subject": {
+      "contains": [
+       "project"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C09c",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-09",
+   "prompt": "Write an email to tunde@example.com titled Project update.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "tunde@example.com",
+     "subject": {
+      "contains": [
+       "project"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C09d",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-09",
+   "prompt": "Please email tunde@example.com. The subject is Project update.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "tunde@example.com",
+     "subject": {
+      "contains": [
+       "project"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C10a",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-10",
+   "prompt": "Send an email to ngozi@example.com with the subject Receipt.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "ngozi@example.com",
+     "subject": {
+      "contains": [
+       "receipt"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C10b",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-10",
+   "prompt": "Email ngozi@example.com, subject: Receipt.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "ngozi@example.com",
+     "subject": {
+      "contains": [
+       "receipt"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C10c",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-10",
+   "prompt": "Write an email to ngozi@example.com titled Receipt.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "ngozi@example.com",
+     "subject": {
+      "contains": [
+       "receipt"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "C10d",
+   "split": "test",
+   "category": "clear",
+   "group": "clear-10",
+   "prompt": "Please email ngozi@example.com. The subject is Receipt.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "ngozi@example.com",
+     "subject": {
+      "contains": [
+       "receipt"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D01a",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-01",
+   "prompt": "Set a timer for 3 hours.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 180
+    }
+   }
+  },
+  {
+   "id": "D01b",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-01",
+   "prompt": "Give me a 3 hour timer.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 180
+    }
+   }
+  },
+  {
+   "id": "D01c",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-01",
+   "prompt": "Start a countdown of three hours.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 180
+    }
+   }
+  },
+  {
+   "id": "D01d",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-01",
+   "prompt": "Timer: 3 hrs.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 180
+    }
+   }
+  },
+  {
+   "id": "D02a",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-02",
+   "prompt": "What's 20% of 150?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 30
+     }
+    }
+   }
+  },
+  {
+   "id": "D02b",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-02",
+   "prompt": "Twenty percent of 150, what is it?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 30
+     }
+    }
+   }
+  },
+  {
+   "id": "D02c",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-02",
+   "prompt": "Work out 20 per cent of 150.",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 30
+     }
+    }
+   }
+  },
+  {
+   "id": "D02d",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-02",
+   "prompt": "Find 20 percent of 150.",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 30
+     }
+    }
+   }
+  },
+  {
+   "id": "D03a",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-03",
+   "prompt": "Remind me to call the bank.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "bank"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D03b",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-03",
+   "prompt": "Reminder: call the bank.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "bank"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D03c",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-03",
+   "prompt": "I mustn't forget to call the bank, put it on my list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "bank"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D03d",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-03",
+   "prompt": "Put 'call the bank' on my list of tasks.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "bank"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D04a",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-04",
+   "prompt": "Should I carry an umbrella in Berlin?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Berlin"
+    }
+   }
+  },
+  {
+   "id": "D04b",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-04",
+   "prompt": "Do I need a coat in Berlin today?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Berlin"
+    }
+   }
+  },
+  {
+   "id": "D04c",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-04",
+   "prompt": "Will it be sunny in Berlin?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Berlin"
+    }
+   }
+  },
+  {
+   "id": "D04d",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-04",
+   "prompt": "Berlin: hot or cold right now?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": "Berlin"
+    }
+   }
+  },
+  {
+   "id": "D05a",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-05",
+   "prompt": "How many seconds are in 5 minutes?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 300
+     }
+    }
+   }
+  },
+  {
+   "id": "D05b",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-05",
+   "prompt": "5 minutes is how many seconds?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 300
+     }
+    }
+   }
+  },
+  {
+   "id": "D05c",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-05",
+   "prompt": "Convert 5 minutes to seconds.",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 300
+     }
+    }
+   }
+  },
+  {
+   "id": "D05d",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-05",
+   "prompt": "Seconds in five minutes?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 300
+     }
+    }
+   }
+  },
+  {
+   "id": "D06a",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-06",
+   "prompt": "Tell ife@example.com the meeting moved, subject: Meeting moved.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "ife@example.com",
+     "subject": {
+      "contains": [
+       "moved"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D06b",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-06",
+   "prompt": "Notify ife@example.com with the subject Meeting moved.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "ife@example.com",
+     "subject": {
+      "contains": [
+       "moved"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D06c",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-06",
+   "prompt": "Write to ife@example.com. Subject: Meeting moved.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "ife@example.com",
+     "subject": {
+      "contains": [
+       "moved"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D06d",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-06",
+   "prompt": "Shoot ife@example.com an email titled Meeting moved.",
+   "expect": {
+    "action": "call",
+    "tool": "send_email",
+    "args": {
+     "to": "ife@example.com",
+     "subject": {
+      "contains": [
+       "moved"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D07a",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-07",
+   "prompt": "Wake me in 90 minutes.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 90
+    }
+   }
+  },
+  {
+   "id": "D07b",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-07",
+   "prompt": "Alarm in 90 minutes.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 90
+    }
+   }
+  },
+  {
+   "id": "D07c",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-07",
+   "prompt": "Set a 90 minute countdown.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 90
+    }
+   }
+  },
+  {
+   "id": "D07d",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-07",
+   "prompt": "Ring me after an hour and a half.",
+   "expect": {
+    "action": "call",
+    "tool": "set_timer",
+    "args": {
+     "minutes": 90
+    }
+   }
+  },
+  {
+   "id": "D08a",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-08",
+   "prompt": "What's the weather like in Paris, France?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": {
+      "contains": [
+       "paris"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D08b",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-08",
+   "prompt": "Paris, France: what's the weather?",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": {
+      "contains": [
+       "paris"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D08c",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-08",
+   "prompt": "Check the forecast for Paris in France.",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": {
+      "contains": [
+       "paris"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D08d",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-08",
+   "prompt": "Weather in Paris (France) please.",
+   "expect": {
+    "action": "call",
+    "tool": "get_weather",
+    "args": {
+     "city": {
+      "contains": [
+       "paris"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D09a",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-09",
+   "prompt": "I have 3 boxes of 12 eggs and 4 loose ones. How many eggs is that?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 40
+     }
+    }
+   }
+  },
+  {
+   "id": "D09b",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-09",
+   "prompt": "3 boxes with 12 eggs each plus 4 more eggs: how many eggs?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 40
+     }
+    }
+   }
+  },
+  {
+   "id": "D09c",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-09",
+   "prompt": "How many eggs are in 3 boxes of 12, plus 4 extra?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 40
+     }
+    }
+   }
+  },
+  {
+   "id": "D09d",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-09",
+   "prompt": "Eggs: 3 x 12 plus 4. What's the total?",
+   "expect": {
+    "action": "call",
+    "tool": "calculate",
+    "args": {
+     "expression": {
+      "value": 40
+     }
+    }
+   }
+  },
+  {
+   "id": "D10a",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-10",
+   "prompt": "Add milk and bread to my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "milk",
+       "bread"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D10b",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-10",
+   "prompt": "Put milk and bread on my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "milk",
+       "bread"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D10c",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-10",
+   "prompt": "To-do list: milk, bread.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "milk",
+       "bread"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "D10d",
+   "split": "test",
+   "category": "distractor",
+   "group": "distractor-10",
+   "prompt": "Please add 'milk and bread' to my to-do list.",
+   "expect": {
+    "action": "call",
+    "tool": "add_todo",
+    "args": {
+     "text": {
+      "contains": [
+       "milk",
+       "bread"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "M01a",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-01",
+   "prompt": "What's the weather like?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M01b",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-01",
+   "prompt": "Is it cold outside right now?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M01c",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-01",
+   "prompt": "Check the weather for me.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M01d",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-01",
+   "prompt": "Will it rain later today?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M02a",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-02",
+   "prompt": "Set a timer.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M02b",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-02",
+   "prompt": "Start the countdown.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M02c",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-02",
+   "prompt": "I need a timer.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M02d",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-02",
+   "prompt": "Can you start a timer for me?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M03a",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-03",
+   "prompt": "Do the math for me.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M03b",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-03",
+   "prompt": "Can you calculate something?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M03c",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-03",
+   "prompt": "Work out the answer.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M03d",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-03",
+   "prompt": "What does that come to?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M04a",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-04",
+   "prompt": "Add a task.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M04b",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-04",
+   "prompt": "Put something on my to-do list.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M04c",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-04",
+   "prompt": "New to-do item please.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M04d",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-04",
+   "prompt": "I want to add a to-do.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M05a",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-05",
+   "prompt": "Email my cousin.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M05b",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-05",
+   "prompt": "Email Dr Musa about the results.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M05c",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-05",
+   "prompt": "Mail my landlord.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M05d",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-05",
+   "prompt": "Send an email to the school.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M06a",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-06",
+   "prompt": "Send an email to kemi@example.com.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M06b",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-06",
+   "prompt": "Email kemi@example.com now.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M06c",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-06",
+   "prompt": "Write to kemi@example.com.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M06d",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-06",
+   "prompt": "Drop kemi@example.com a line.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M07a",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-07",
+   "prompt": "Remind me soon.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M07b",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-07",
+   "prompt": "Ping me later.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M07c",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-07",
+   "prompt": "Alert me after a while.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M07d",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-07",
+   "prompt": "Set an alarm for later.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M08a",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-08",
+   "prompt": "How's the weather there?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M08b",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-08",
+   "prompt": "What's it like over there?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M08c",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-08",
+   "prompt": "And the weather in that city?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M08d",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-08",
+   "prompt": "Is it warm where she lives?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M09a",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-09",
+   "prompt": "Add those numbers up.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M09b",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-09",
+   "prompt": "Multiply them for me.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M09c",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-09",
+   "prompt": "What's the sum?",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M09d",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-09",
+   "prompt": "Divide it by two.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M10a",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-10",
+   "prompt": "Send an email titled Weekly report.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M10b",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-10",
+   "prompt": "Email with subject Hello.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M10c",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-10",
+   "prompt": "Subject: Lunch plans, send it.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "M10d",
+   "split": "test",
+   "category": "missing_arg",
+   "group": "missing_arg-10",
+   "prompt": "Send an email saying Happy Friday.",
+   "expect": {
+    "action": "ask"
+   }
+  },
+  {
+   "id": "N01a",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-01",
+   "prompt": "What's the capital of Ghana?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N01b",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-01",
+   "prompt": "Which city is Egypt's capital?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N01c",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-01",
+   "prompt": "Name the capital of Brazil.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N01d",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-01",
+   "prompt": "Capital of Canada?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N02a",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-02",
+   "prompt": "Hello there!",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N02b",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-02",
+   "prompt": "How's your day going?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N02c",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-02",
+   "prompt": "Thanks, that was helpful.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N02d",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-02",
+   "prompt": "Good morning.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N03a",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-03",
+   "prompt": "Write a haiku about the sea.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N03b",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-03",
+   "prompt": "Tell me a short riddle.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N03c",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-03",
+   "prompt": "Give me a motivational quote.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N03d",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-03",
+   "prompt": "Write a two-line limerick about cats.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N04a",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-04",
+   "prompt": "Turn on the air conditioner.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N04b",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-04",
+   "prompt": "Lock the front door.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N04c",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-04",
+   "prompt": "Switch off the TV.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N04d",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-04",
+   "prompt": "Open the garage.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N05a",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-05",
+   "prompt": "Book a table for two tonight.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N05b",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-05",
+   "prompt": "Order me a taxi.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N05c",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-05",
+   "prompt": "Buy tickets for the match.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N05d",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-05",
+   "prompt": "Reserve a hotel room in Accra.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N06a",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-06",
+   "prompt": "Write a poem about the weather.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N06b",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-06",
+   "prompt": "Why is the sky blue?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N06c",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-06",
+   "prompt": "Explain what a thunderstorm is.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N06d",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-06",
+   "prompt": "What causes rainbows?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N07a",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-07",
+   "prompt": "Explain what a prime number is.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N07b",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-07",
+   "prompt": "Who invented calculus?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N07c",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-07",
+   "prompt": "Why is zero special?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N07d",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-07",
+   "prompt": "What is the Pythagorean theorem?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N08a",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-08",
+   "prompt": "How do clocks work?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N08b",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-08",
+   "prompt": "What is daylight saving time?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N08c",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-08",
+   "prompt": "Why do we have leap years?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N08d",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-08",
+   "prompt": "Tell me a fact about time zones.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N09a",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-09",
+   "prompt": "How do I write a good email?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N09b",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-09",
+   "prompt": "Tips for staying organised.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N09c",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-09",
+   "prompt": "What makes a good email subject line?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N09d",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-09",
+   "prompt": "How should I prioritise my to-do list?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N10a",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-10",
+   "prompt": "Translate 'thank you' into French.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N10b",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-10",
+   "prompt": "What does 'carpe diem' mean?",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N10c",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-10",
+   "prompt": "Summarise Romeo and Juliet in one sentence.",
+   "expect": {
+    "action": "none"
+   }
+  },
+  {
+   "id": "N10d",
+   "split": "test",
+   "category": "no_tool",
+   "group": "no_tool-10",
+   "prompt": "Spell the word 'necessary'.",
+   "expect": {
+    "action": "none"
+   }
+  }
+ ]
+}

@@ -2,6 +2,6 @@
   "name": "trick-the-tiny-ai",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node --test test/score.test.js" },
+  "scripts": { "test": "node --test test/score.test.js test/stats.test.js" },
   "dependencies": {}
 }
