@@ -1,6 +1,6 @@
 {
  "base": "https://mckelly-pepple.vercel.app",
- "at": "2026-12-06T18:07:57.411Z",
+ "at": "2026-12-06T18:25:14.413Z",
  "pages": [
   {
    "page": "/",
@@ -61,6 +61,116 @@
    "file": "reliability-desktop-light.jpg"
   },
   {
+   "page": "/edgar-analyst",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "edgar-desktop-light.jpg"
+  },
+  {
+   "page": "/rag-evalkit",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "rag-evalkit-desktop-light.jpg"
+  },
+  {
+   "page": "/data-analyst",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "data-analyst-desktop-light.jpg"
+  },
+  {
+   "page": "/model-lab",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "model-lab-desktop-light.jpg"
+  },
+  {
+   "page": "/ask-your-files",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "ask-your-files-desktop-light.jpg"
+  },
+  {
+   "page": "/doc-extract",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "doc-extract-desktop-light.jpg"
+  },
+  {
+   "page": "/voice-to-tasks",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "voice-desktop-light.jpg"
+  },
+  {
+   "page": "/pytorch-pets",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "pytorch-pets-desktop-light.jpg"
+  },
+  {
+   "page": "/plant-disease",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "plant-desktop-light.jpg"
+  },
+  {
+   "page": "/habit-tracker",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "habit-desktop-light.jpg"
+  },
+  {
+   "page": "/animal-classifier",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "animal-desktop-light.jpg"
+  },
+  {
    "page": "/",
    "view": "mobile",
    "scheme": "light",
@@ -117,8 +227,119 @@
    "errors": [],
    "failed": [],
    "file": "reliability-mobile-light.jpg"
+  },
+  {
+   "page": "/edgar-analyst",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "edgar-mobile-light.jpg"
+  },
+  {
+   "page": "/rag-evalkit",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "rag-evalkit-mobile-light.jpg"
+  },
+  {
+   "page": "/data-analyst",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "data-analyst-mobile-light.jpg"
+  },
+  {
+   "page": "/model-lab",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "model-lab-mobile-light.jpg"
+  },
+  {
+   "page": "/ask-your-files",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "ask-your-files-mobile-light.jpg"
+  },
+  {
+   "page": "/doc-extract",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "doc-extract-mobile-light.jpg"
+  },
+  {
+   "page": "/voice-to-tasks",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "voice-mobile-light.jpg"
+  },
+  {
+   "page": "/pytorch-pets",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "pytorch-pets-mobile-light.jpg"
+  },
+  {
+   "page": "/plant-disease",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "plant-mobile-light.jpg"
+  },
+  {
+   "page": "/habit-tracker",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "habit-mobile-light.jpg"
+  },
+  {
+   "page": "/animal-classifier",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "animal-mobile-light.jpg"
   }
  ],
+ "blockedHosts": [],
  "reveal": [
   {
    "view": "desktop",
