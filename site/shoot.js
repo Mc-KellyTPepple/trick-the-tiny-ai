@@ -25,6 +25,9 @@ for (const [vname, vp] of VIEWS) {
       page.on("requestfailed", (r) => failed.push(r.url().slice(0, 200)));
       const resp = await page.goto(BASE + path, { waitUntil: "networkidle", timeout: 60000 });
       await page.waitForTimeout(1500);
+      // scroll through the page so scroll-reveal animations run before the screenshot
+      await page.evaluate(async () => { const h = document.documentElement.scrollHeight; for (let y = 0; y < h; y += 500) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } window.scrollTo(0, 0); });
+      await page.waitForTimeout(800);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       const file = `${name}-${vname}-${scheme}.jpg`;
       await page.screenshot({ path: `${OUT}/${file}`, fullPage: true, type: "jpeg", quality: 72 });
