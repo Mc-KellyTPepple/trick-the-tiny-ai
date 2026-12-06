@@ -1,0 +1,122 @@
+{
+ "base": "https://mckelly-pepple.vercel.app",
+ "at": "2026-12-06T18:00:06.967Z",
+ "pages": [
+  {
+   "page": "/",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "home-desktop-light.jpg",
+   "links": [
+    "/trick-the-tiny-ai/write-up",
+    "/McKelly-Pepple-CV.pdf",
+    "/trick-the-tiny-ai",
+    "/edgar-analyst",
+    "/rag-evalkit",
+    "/data-analyst",
+    "/model-lab",
+    "/ask-your-files",
+    "/doc-extract",
+    "/voice-to-tasks",
+    "/pytorch-pets",
+    "/plant-disease",
+    "/habit-tracker",
+    "/animal-classifier",
+    "/reliability"
+   ]
+  },
+  {
+   "page": "/trick-the-tiny-ai",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "game-desktop-light.jpg",
+   "gameStarted": true
+  },
+  {
+   "page": "/trick-the-tiny-ai/write-up",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "writeup-desktop-light.jpg"
+  },
+  {
+   "page": "/reliability",
+   "view": "desktop",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "reliability-desktop-light.jpg"
+  },
+  {
+   "page": "/",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "home-mobile-light.jpg",
+   "links": [
+    "/trick-the-tiny-ai/write-up",
+    "/McKelly-Pepple-CV.pdf",
+    "/trick-the-tiny-ai",
+    "/edgar-analyst",
+    "/rag-evalkit",
+    "/data-analyst",
+    "/model-lab",
+    "/ask-your-files",
+    "/doc-extract",
+    "/voice-to-tasks",
+    "/pytorch-pets",
+    "/plant-disease",
+    "/habit-tracker",
+    "/animal-classifier",
+    "/reliability"
+   ]
+  },
+  {
+   "page": "/trick-the-tiny-ai",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "game-mobile-light.jpg",
+   "gameStarted": true
+  },
+  {
+   "page": "/trick-the-tiny-ai/write-up",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "writeup-mobile-light.jpg"
+  },
+  {
+   "page": "/reliability",
+   "view": "mobile",
+   "scheme": "light",
+   "status": 200,
+   "overflowPx": 0,
+   "errors": [],
+   "failed": [],
+   "file": "reliability-mobile-light.jpg"
+  }
+ ]
+}
