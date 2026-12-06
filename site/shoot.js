@@ -16,7 +16,7 @@ for (const [vname, vp] of VIEWS) {
   for (const scheme of ["light", "dark"]) {
     if (vname === "mobile" && scheme === "dark") continue;
     if (vname === "desktop" && scheme === "dark") continue;
-    const ctx = await browser.newContext({ viewport: vp, colorScheme: scheme, deviceScaleFactor: 1 });
+    const ctx = await browser.newContext({ viewport: vp, colorScheme: scheme, deviceScaleFactor: 1, reducedMotion: "reduce" });
     for (const [name, path] of PAGES) {
       const page = await ctx.newPage();
       const errors = [], failed = [];
@@ -49,6 +49,26 @@ for (const [vname, vp] of VIEWS) {
     await ctx.close();
   }
 }
+// Separate check with normal motion: do the project cards become visible when a visitor scrolls to them?
+report.reveal = [];
+for (const [vname, vp] of VIEWS) {
+  const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 1 });
+  const page = await ctx.newPage();
+  await page.goto(BASE + "/", { waitUntil: "networkidle", timeout: 60000 });
+  await page.evaluate(() => document.querySelector("#projects").scrollIntoView());
+  await page.waitForTimeout(400);
+  await page.mouse.wheel(0, 700);
+  await page.waitForTimeout(1200);
+  const info = await page.evaluate(() => {
+    const cards = [...document.querySelectorAll(".pcCard")];
+    const vis = cards.filter((c) => { const r = c.getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; });
+    return { total: cards.length, inView: vis.length, opacities: vis.map((c) => Number(getComputedStyle(c).opacity)) };
+  });
+  await page.screenshot({ path: `${OUT}/home-projects-scrolled-${vname}.jpg`, type: "jpeg", quality: 75 });
+  report.reveal.push({ view: vname, ...info });
+  await ctx.close();
+}
+console.log(JSON.stringify(report.reveal));
 await browser.close();
 fs.writeFileSync(`${OUT}/report.json`, JSON.stringify(report, null, 1));
 console.log(JSON.stringify(report.pages.map((p) => ({ p: p.page, v: p.view, s: p.status, o: p.overflowPx, e: p.errors.length, f: p.failed.length, g: p.gameStarted })), null, 0));
