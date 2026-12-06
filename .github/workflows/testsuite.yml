@@ -1,0 +1,49 @@
+name: testsuite
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: qwen3-0.6b, model: onnx-community/Qwen3-0.6B-ONNX, dtypes: "fp32,q4f16" }
+          - { name: qwen3-1.7b, model: onnx-community/Qwen3-1.7B-ONNX, dtypes: "q4f16" }
+          - { name: llama3.2-1b, model: onnx-community/Llama-3.2-1B-Instruct, dtypes: "q4f16" }
+          - { name: qwen2.5-0.5b, model: onnx-community/Qwen2.5-0.5B-Instruct, dtypes: "q4f16" }
+          - { name: smollm2-360m, model: HuggingFaceTB/SmolLM2-360M-Instruct, dtypes: "q4f16" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test
+      - run: npm install --no-save @huggingface/transformers --no-audit --no-fund
+      - run: node src/run.js --suite data/test.json --max-new-tokens 128 --model "${{ matrix.model }}" --name "${{ matrix.name }}" --dtypes "${{ matrix.dtypes }}" --shots 0,3 --out "results/test/${{ matrix.name }}.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-${{ matrix.name }}
+          path: results/test/${{ matrix.name }}.json
+
+  analyze:
+    needs: run
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { path: results/test, pattern: test-*, merge-multiple: true }
+      - run: node src/analyze.js results/test | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add results/test; git commit -m "Test-suite results [skip ci]" || exit 0
+          git pull --rebase origin main && git push
