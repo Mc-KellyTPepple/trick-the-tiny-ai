@@ -1,6 +1,6 @@
 {
  "base": "https://mckelly-pepple.vercel.app",
- "at": "2026-12-06T18:05:52.086Z",
+ "at": "2026-12-06T18:07:57.411Z",
  "pages": [
   {
    "page": "/",
@@ -117,6 +117,24 @@
    "errors": [],
    "failed": [],
    "file": "reliability-mobile-light.jpg"
+  }
+ ],
+ "reveal": [
+  {
+   "view": "desktop",
+   "total": 15,
+   "inView": 1,
+   "opacities": [
+    1
+   ]
+  },
+  {
+   "view": "mobile",
+   "total": 15,
+   "inView": 1,
+   "opacities": [
+    1
+   ]
   }
  ]
 }
