@@ -5,7 +5,11 @@ import fs from "node:fs";
 
 const BASE = process.env.BASE || "https://mckelly-pepple.vercel.app";
 const OUT = "site-shots";
-const PAGES = [["home", "/"], ["game", "/trick-the-tiny-ai"], ["writeup", "/trick-the-tiny-ai/write-up"], ["reliability", "/reliability"]];
+const PAGES = [["home", "/"], ["game", "/trick-the-tiny-ai"], ["writeup", "/trick-the-tiny-ai/write-up"], ["reliability", "/reliability"],
+  ["edgar", "/edgar-analyst"], ["rag-evalkit", "/rag-evalkit"], ["data-analyst", "/data-analyst"], ["model-lab", "/model-lab"],
+  ["ask-your-files", "/ask-your-files"], ["doc-extract", "/doc-extract"], ["voice", "/voice-to-tasks"], ["pytorch-pets", "/pytorch-pets"],
+  ["plant", "/plant-disease"], ["habit", "/habit-tracker"], ["animal", "/animal-classifier"]];
+const blocked = new Set();
 const VIEWS = [["desktop", { width: 1280, height: 900 }], ["mobile", { width: 390, height: 844 }]];
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
@@ -17,6 +21,13 @@ for (const [vname, vp] of VIEWS) {
     if (vname === "mobile" && scheme === "dark") continue;
     if (vname === "desktop" && scheme === "dark") continue;
     const ctx = await browser.newContext({ viewport: vp, colorScheme: scheme, deviceScaleFactor: 1, reducedMotion: "reduce" });
+    // Safety: only same-origin requests are allowed, so no free Render server (or any other host) is ever contacted.
+    await ctx.route("**/*", (route) => {
+      const u = new URL(route.request().url());
+      if (u.origin === new URL(BASE).origin && !u.pathname.startsWith("/api/")) return route.continue();
+      blocked.add(u.host + (u.pathname.startsWith("/api/") ? u.pathname : ""));
+      return route.abort();
+    });
     for (const [name, path] of PAGES) {
       const page = await ctx.newPage();
       const errors = [], failed = [];
@@ -50,6 +61,7 @@ for (const [vname, vp] of VIEWS) {
   }
 }
 // Separate check with normal motion: do the project cards become visible when a visitor scrolls to them?
+report.blockedHosts = [...blocked];
 report.reveal = [];
 for (const [vname, vp] of VIEWS) {
   const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 1 });
