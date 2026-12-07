@@ -16,10 +16,10 @@ TERMS = [("Apple___Apple_scab", "apple scab leaf"), ("Apple___Cedar_apple_rust",
          ("Tomato___healthy", "tomato leaf healthy"), ("Apple___healthy", "apple leaf healthy")]
 PER = 3
 subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/Mc-KellyTPepple/plant-disease-diagnosis", "p"], check=True)
-sys.path.insert(0, "p"); os.chdir("p")
+P = os.path.abspath("p"); sys.path.insert(0, P); os.chdir(P)
 import classifier as c
 from disease_info import DISEASE_INFO
-os.chdir("..")
+os.chdir(os.path.dirname(P))
 name = lambda lab: DISEASE_INFO.get(lab, {}).get("name", lab)
 os.makedirs("plant-gallery/img", exist_ok=True)
 items = []
