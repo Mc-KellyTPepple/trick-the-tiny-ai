@@ -1,0 +1,17 @@
+name: animal-gallery
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install onnxruntime numpy pillow requests
+      - run: python site/animal_gallery.py
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          rm -rf m; git add animal-gallery; git commit -m "Animal gallery [skip ci]" || echo none
+          git pull --rebase -q; git push
