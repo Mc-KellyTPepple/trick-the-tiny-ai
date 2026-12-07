@@ -1,37 +1,37 @@
 [
  {
   "name": "edgar",
-  "ok": false,
-  "note": "TimeoutError: locator.waitFor: Timeout 240000ms exceeded.\nCall log:\n  - waiting for locator('text=/server is awake|backend is awake|is awake/i').first() to be visible\n",
-  "seconds": 242,
+  "ok": true,
+  "note": "",
+  "seconds": 40,
   "errors": []
  },
  {
   "name": "data-analyst",
-  "ok": false,
-  "note": "TimeoutError: locator.waitFor: Timeout 240000ms exceeded.\nCall log:\n  - waiting for locator('text=/server is awake|backend is awake|is awake/i').first() to be visible\n",
-  "seconds": 242,
+  "ok": true,
+  "note": "",
+  "seconds": 18,
   "errors": []
  },
  {
   "name": "model-lab",
-  "ok": false,
-  "note": "TimeoutError: locator.waitFor: Timeout 240000ms exceeded.\nCall log:\n  - waiting for locator('text=/server is awake|backend is awake|is awake/i').first() to be visible\n",
-  "seconds": 242,
+  "ok": true,
+  "note": "",
+  "seconds": 84,
   "errors": []
  },
  {
   "name": "doc-extract",
-  "ok": false,
-  "note": "TimeoutError: locator.waitFor: Timeout 240000ms exceeded.\nCall log:\n  - waiting for locator('text=/server is awake|backend is awake|is awake/i').first() to be visible\n",
-  "seconds": 242,
+  "ok": true,
+  "note": "",
+  "seconds": 88,
   "errors": []
  },
  {
   "name": "voice",
-  "ok": false,
-  "note": "TimeoutError: locator.waitFor: Timeout 240000ms exceeded.\nCall log:\n  - waiting for locator('text=/server is awake|backend is awake|is awake/i').first() to be visible\n",
-  "seconds": 242,
+  "ok": true,
+  "note": "",
+  "seconds": 22,
   "errors": []
  }
 ]
