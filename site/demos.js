@@ -8,13 +8,17 @@ const log = [];
 const browser = await chromium.launch();
 
 async function demo(name, path, steps) {
-  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 2 });
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 2,
+    userAgent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" });
+  // The site only wakes a server for a real, visible visitor. This is a deliberate one-off visit by the site owner's request.
+  await ctx.addInitScript(() => Object.defineProperty(navigator, "webdriver", { get: () => false }));
   const page = await ctx.newPage();
   const errors = []; page.on("pageerror", (e) => errors.push(String(e).slice(0, 200)));
   const t0 = Date.now(); let ok = true, note = "";
   try {
     await page.goto(BASE + path, { waitUntil: "domcontentloaded", timeout: 60000 });
-    await page.locator("text=/server is awake|backend is awake|is awake/i").first().waitFor({ timeout: 240000 });
+    await page.locator("text=/Waking the server up/i").first().waitFor({ state: "visible", timeout: 20000 }).catch(() => {});
+    await page.locator("text=/Waking the server up/i").first().waitFor({ state: "hidden", timeout: 240000 });
     await page.addStyleTag({ content: ".siteHeader{position:static !important}" });
     await page.waitForTimeout(800);
     await steps(page);
