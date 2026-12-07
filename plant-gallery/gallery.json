@@ -1,0 +1,1093 @@
+{
+ "items": [
+  {
+   "img": "01.jpg",
+   "term": "apple scab leaf",
+   "truthLabel": "Apple___Apple_scab",
+   "truth": "Apple Scab",
+   "title": "File:Apple scab SEM.jpg",
+   "author": "unknown",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_scab_SEM.jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Healthy Tomato",
+     "label": "Tomato___healthy",
+     "p": 0.314
+    },
+    {
+     "name": "Healthy Soybean",
+     "label": "Soybean___healthy",
+     "p": 0.16
+    },
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.069
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.044
+    }
+   ]
+  },
+  {
+   "img": "02.jpg",
+   "term": "apple scab leaf",
+   "truthLabel": "Apple___Apple_scab",
+   "truth": "Apple Scab",
+   "title": "File:Planting guide (16188994959).jpg",
+   "author": "Bountiful Ridge Nurseries.; Henry G. Gilbert Nursery and Seed Trade Catalog Coll",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Planting_guide_(16188994959).jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.25
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.148
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.09
+    },
+    {
+     "name": "Tomato Yellow Leaf Curl Virus",
+     "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+     "p": 0.046
+    }
+   ]
+  },
+  {
+   "img": "03.jpg",
+   "term": "apple scab leaf",
+   "truthLabel": "Apple___Apple_scab",
+   "truth": "Apple Scab",
+   "title": "File:Planting guide (16200591528).jpg",
+   "author": "Bountiful Ridge Nurseries.; Henry G. Gilbert Nursery and Seed Trade Catalog Coll",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Planting_guide_(16200591528).jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.157
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.116
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.076
+    },
+    {
+     "name": "Grape Leaf Blight",
+     "label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+     "p": 0.068
+    }
+   ]
+  },
+  {
+   "img": "04.jpg",
+   "term": "cedar apple rust leaf",
+   "truthLabel": "Apple___Cedar_apple_rust",
+   "truth": "Cedar Apple Rust",
+   "title": "File:2012-06-23 Gymnosporangium juniperi-virginianae Schweinitz 230353.jpg",
+   "author": "This image was created by user Andrew Durso (amdurso) at Mushroom Observer, a so",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2012-06-23_Gymnosporangium_juniperi-virginianae_Schweinitz_230353.jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.115
+    },
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.102
+    },
+    {
+     "name": "Healthy Raspberry",
+     "label": "Raspberry___healthy",
+     "p": 0.074
+    },
+    {
+     "name": "Tomato Septoria Leaf Spot",
+     "label": "Tomato___Septoria_leaf_spot",
+     "p": 0.063
+    }
+   ]
+  },
+  {
+   "img": "05.jpg",
+   "term": "cedar apple rust leaf",
+   "truthLabel": "Apple___Cedar_apple_rust",
+   "truth": "Cedar Apple Rust",
+   "title": "File:Gymnosporangium juniperi-virginianae 186444343.jpg",
+   "author": "wearethechampignons",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gymnosporangium_juniperi-virginianae_186444343.jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Corn Northern Leaf Blight",
+     "label": "Corn_(maize)___Northern_Leaf_Blight",
+     "p": 0.222
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.069
+    },
+    {
+     "name": "Tomato Septoria Leaf Spot",
+     "label": "Tomato___Septoria_leaf_spot",
+     "p": 0.051
+    },
+    {
+     "name": "Healthy Blueberry",
+     "label": "Blueberry___healthy",
+     "p": 0.045
+    }
+   ]
+  },
+  {
+   "img": "06.jpg",
+   "term": "cedar apple rust leaf",
+   "truthLabel": "Apple___Cedar_apple_rust",
+   "truth": "Cedar Apple Rust",
+   "title": "File:Gymnosporangium juniperi-virginianae 186444313.jpg",
+   "author": "wearethechampignons",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gymnosporangium_juniperi-virginianae_186444313.jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Corn Northern Leaf Blight",
+     "label": "Corn_(maize)___Northern_Leaf_Blight",
+     "p": 0.211
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.099
+    },
+    {
+     "name": "Tomato Septoria Leaf Spot",
+     "label": "Tomato___Septoria_leaf_spot",
+     "p": 0.055
+    },
+    {
+     "name": "Healthy Raspberry",
+     "label": "Raspberry___healthy",
+     "p": 0.039
+    }
+   ]
+  },
+  {
+   "img": "07.jpg",
+   "term": "grape black rot leaf",
+   "truthLabel": "Grape___Black_rot",
+   "truth": "Grape Black Rot",
+   "title": "File:Guignardia bidwellii (black rot) on grape 1.jpg",
+   "author": "Clemson University - USDA Cooperative Extension Slide Series, Bugwood.org",
+   "license": "CC BY 3.0 us",
+   "page": "https://commons.wikimedia.org/wiki/File:Guignardia_bidwellii_(black_rot)_on_grape_1.jpg",
+   "level": "high",
+   "top": [
+    {
+     "name": "Grape Black Rot",
+     "label": "Grape___Black_rot",
+     "p": 0.868
+    },
+    {
+     "name": "Cedar Apple Rust",
+     "label": "Apple___Cedar_apple_rust",
+     "p": 0.022
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.014
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.007
+    }
+   ]
+  },
+  {
+   "img": "08.jpg",
+   "term": "grape black rot leaf",
+   "truthLabel": "Grape___Black_rot",
+   "truth": "Grape Black Rot",
+   "title": "File:Guignardia bidwellii (black rot) 2.jpg",
+   "author": "Clemson University - USDA Cooperative Extension Slide Series, United States",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Guignardia_bidwellii_(black_rot)_2.jpg",
+   "level": "high",
+   "top": [
+    {
+     "name": "Grape Black Rot",
+     "label": "Grape___Black_rot",
+     "p": 0.974
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.004
+    },
+    {
+     "name": "Cedar Apple Rust",
+     "label": "Apple___Cedar_apple_rust",
+     "p": 0.001
+    },
+    {
+     "name": "Squash Powdery Mildew",
+     "label": "Squash___Powdery_mildew",
+     "p": 0.001
+    }
+   ]
+  },
+  {
+   "img": "09.jpg",
+   "term": "grape black rot leaf",
+   "truthLabel": "Grape___Black_rot",
+   "truth": "Grape Black Rot",
+   "title": "File:Manns' superior seeds (16388328481).jpg",
+   "author": "Henry G. Gilbert Nursery and Seed Trade Catalog Collection.; J. Manns &amp; Co.",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manns%27_superior_seeds_(16388328481).jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.207
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.08
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.075
+    },
+    {
+     "name": "Tomato Yellow Leaf Curl Virus",
+     "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+     "p": 0.065
+    }
+   ]
+  },
+  {
+   "img": "10.jpg",
+   "term": "potato late blight leaf",
+   "truthLabel": "Potato___Late_blight",
+   "truth": "Potato Late Blight",
+   "title": "File:Late blight on potato leaf 2.jpg",
+   "author": "Howard F. Schwartz, Colorado State University, United States",
+   "license": "CC BY 3.0 us",
+   "page": "https://commons.wikimedia.org/wiki/File:Late_blight_on_potato_leaf_2.jpg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.557
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.383
+    },
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.01
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.009
+    }
+   ]
+  },
+  {
+   "img": "11.jpg",
+   "term": "potato late blight leaf",
+   "truthLabel": "Potato___Late_blight",
+   "truth": "Potato Late Blight",
+   "title": "File:Potato Late Blight.JPG",
+   "author": "Bj\u00f6rn Andersson (SLU)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Potato_Late_Blight.JPG",
+   "level": "high",
+   "top": [
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.764
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.201
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.004
+    },
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.003
+    }
+   ]
+  },
+  {
+   "img": "12.jpg",
+   "term": "potato late blight leaf",
+   "truthLabel": "Potato___Late_blight",
+   "truth": "Potato Late Blight",
+   "title": "File:Phytophthora infestans on potato leaf 2.jpg",
+   "author": "Mary Ann Hansen, Virginia Polytechnic Institute and State University, United Sta",
+   "license": "CC BY 3.0 us",
+   "page": "https://commons.wikimedia.org/wiki/File:Phytophthora_infestans_on_potato_leaf_2.jpg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.747
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.19
+    },
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.01
+    },
+    {
+     "name": "Cedar Apple Rust",
+     "label": "Apple___Cedar_apple_rust",
+     "p": 0.008
+    }
+   ]
+  },
+  {
+   "img": "13.jpg",
+   "term": "tomato early blight leaf",
+   "truthLabel": "Tomato___Early_blight",
+   "truth": "Tomato Early Blight",
+   "title": "File:Bolgiano's 1902 catalogue (16162420538).jpg",
+   "author": "F.W. Bolgiano &amp; Co.; Henry G. Gilbert Nursery and Seed Trade Catalog Collect",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bolgiano%27s_1902_catalogue_(16162420538).jpg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.571
+    },
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.118
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.038
+    },
+    {
+     "name": "Healthy Raspberry",
+     "label": "Raspberry___healthy",
+     "p": 0.03
+    }
+   ]
+  },
+  {
+   "img": "14.jpg",
+   "term": "tomato late blight leaf",
+   "truthLabel": "Tomato___Late_blight",
+   "truth": "Tomato Late Blight",
+   "title": "File:Tomato late blight leaf curl 2 (5816171413).jpg",
+   "author": "Scot Nelson from Honolulu, Hawaii, USA",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomato_late_blight_leaf_curl_2_(5816171413).jpg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.512
+    },
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.281
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.089
+    },
+    {
+     "name": "Tomato Early Blight",
+     "label": "Tomato___Early_blight",
+     "p": 0.022
+    }
+   ]
+  },
+  {
+   "img": "15.jpg",
+   "term": "tomato late blight leaf",
+   "truthLabel": "Tomato___Late_blight",
+   "truth": "Tomato Late Blight",
+   "title": "File:Tomato late blight leaf sporulating lesions 1 (5816170621).jpg",
+   "author": "Scot Nelson from Honolulu, Hawaii, USA",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomato_late_blight_leaf_sporulating_lesions_1_(5816170621).jpg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.45
+    },
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.383
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.117
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.012
+    }
+   ]
+  },
+  {
+   "img": "16.jpg",
+   "term": "tomato late blight leaf",
+   "truthLabel": "Tomato___Late_blight",
+   "truth": "Tomato Late Blight",
+   "title": "File:Late blight on tomato leaf (7871756748).jpg",
+   "author": "Dwight Sipler from Stow, MA, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Late_blight_on_tomato_leaf_(7871756748).jpg",
+   "level": "high",
+   "top": [
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.85
+    },
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.058
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.051
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.014
+    }
+   ]
+  },
+  {
+   "img": "17.jpg",
+   "term": "tomato leaf mold",
+   "truthLabel": "Tomato___Leaf_Mold",
+   "truth": "Tomato Leaf Mold",
+   "title": "File:Tomaat bladvlekkenziekte.jpg",
+   "author": "Rasbak at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomaat_bladvlekkenziekte.jpg",
+   "level": "high",
+   "top": [
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.946
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.023
+    },
+    {
+     "name": "Tomato Mosaic Virus",
+     "label": "Tomato___Tomato_mosaic_virus",
+     "p": 0.003
+    },
+    {
+     "name": "Tomato Yellow Leaf Curl Virus",
+     "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+     "p": 0.002
+    }
+   ]
+  },
+  {
+   "img": "18.jpg",
+   "term": "tomato septoria leaf spot",
+   "truthLabel": "Tomato___Septoria_leaf_spot",
+   "truth": "Tomato Septoria Leaf Spot",
+   "title": "File:Septoria leaf spot symptoms on tomato leaf (Septoria lycopersici on Solanum lycopersicum leaf).jpg",
+   "author": "MerielGJones",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Septoria_leaf_spot_symptoms_on_tomato_leaf_(Septoria_lycopersici_on_Solanum_lycopersicum_leaf).jpg",
+   "level": "high",
+   "top": [
+    {
+     "name": "Tomato Septoria Leaf Spot",
+     "label": "Tomato___Septoria_leaf_spot",
+     "p": 0.827
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.068
+    },
+    {
+     "name": "Cedar Apple Rust",
+     "label": "Apple___Cedar_apple_rust",
+     "p": 0.035
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.018
+    }
+   ]
+  },
+  {
+   "img": "19.jpg",
+   "term": "tomato septoria leaf spot",
+   "truthLabel": "Tomato___Septoria_leaf_spot",
+   "truth": "Tomato Septoria Leaf Spot",
+   "title": "File:Septoria lycopersici malagutii leaf spot on tomato leaf.jpg",
+   "author": "Dr Parthasarathy Seethapathy, Tamil Nadu Agricultural University, Bugwood.org",
+   "license": "CC BY 3.0 us",
+   "page": "https://commons.wikimedia.org/wiki/File:Septoria_lycopersici_malagutii_leaf_spot_on_tomato_leaf.jpg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Tomato Early Blight",
+     "label": "Tomato___Early_blight",
+     "p": 0.542
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.403
+    },
+    {
+     "name": "Tomato Septoria Leaf Spot",
+     "label": "Tomato___Septoria_leaf_spot",
+     "p": 0.023
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.01
+    }
+   ]
+  },
+  {
+   "img": "20.jpg",
+   "term": "tomato septoria leaf spot",
+   "truthLabel": "Tomato___Septoria_leaf_spot",
+   "truth": "Tomato Septoria Leaf Spot",
+   "title": "File:Tomato septoria leaf spot 3026.jpg",
+   "author": "Wolan268",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomato_septoria_leaf_spot_3026.jpg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Tomato Septoria Leaf Spot",
+     "label": "Tomato___Septoria_leaf_spot",
+     "p": 0.409
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.167
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.094
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.077
+    }
+   ]
+  },
+  {
+   "img": "21.jpg",
+   "term": "squash powdery mildew leaf",
+   "truthLabel": "Squash___Powdery_mildew",
+   "truth": "Squash Powdery Mildew",
+   "title": "File:Powdery mildew 9.jpg",
+   "author": "Dmitry Brant",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Powdery_mildew_9.jpg",
+   "level": "high",
+   "top": [
+    {
+     "name": "Squash Powdery Mildew",
+     "label": "Squash___Powdery_mildew",
+     "p": 0.968
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.002
+    },
+    {
+     "name": "Tomato Mosaic Virus",
+     "label": "Tomato___Tomato_mosaic_virus",
+     "p": 0.002
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.002
+    }
+   ]
+  },
+  {
+   "img": "22.jpg",
+   "term": "squash powdery mildew leaf",
+   "truthLabel": "Squash___Powdery_mildew",
+   "truth": "Squash Powdery Mildew",
+   "title": "File:K\u00fcrbis-Cucurbita-Echter Mehltau-Golovinomyces-4-JS.jpg",
+   "author": "Schlaghecken Josef",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%BCrbis-Cucurbita-Echter_Mehltau-Golovinomyces-4-JS.jpg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Healthy Soybean",
+     "label": "Soybean___healthy",
+     "p": 0.654
+    },
+    {
+     "name": "Squash Powdery Mildew",
+     "label": "Squash___Powdery_mildew",
+     "p": 0.172
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.065
+    },
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.011
+    }
+   ]
+  },
+  {
+   "img": "23.jpg",
+   "term": "tomato spider mite leaf",
+   "truthLabel": "Tomato___Spider_mites Two-spotted_spider_mite",
+   "truth": "Tomato Spider Mites",
+   "title": "File:Solanum lycopersicum leaves with spider mite or thrips damage in Dnipro by baby-bear.org.jpg",
+   "author": "Natalka Ukraine (baby-bear.org)",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_leaves_with_spider_mite_or_thrips_damage_in_Dnipro_by_baby-bear.org.jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.337
+    },
+    {
+     "name": "Tomato Mosaic Virus",
+     "label": "Tomato___Tomato_mosaic_virus",
+     "p": 0.145
+    },
+    {
+     "name": "Squash Powdery Mildew",
+     "label": "Squash___Powdery_mildew",
+     "p": 0.103
+    },
+    {
+     "name": "Healthy Tomato",
+     "label": "Tomato___healthy",
+     "p": 0.079
+    }
+   ]
+  },
+  {
+   "img": "24.jpg",
+   "term": "peach bacterial spot leaf",
+   "truthLabel": "Peach___Bacterial_spot",
+   "truth": "Peach Bacterial Spot",
+   "title": "File:Planting guide (16373462731).jpg",
+   "author": "Bountiful Ridge Nurseries.; Henry G. Gilbert Nursery and Seed Trade Catalog Coll",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Planting_guide_(16373462731).jpg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.449
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.078
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.054
+    },
+    {
+     "name": "Healthy Tomato",
+     "label": "Tomato___healthy",
+     "p": 0.044
+    }
+   ]
+  },
+  {
+   "img": "25.jpg",
+   "term": "peach bacterial spot leaf",
+   "truthLabel": "Peach___Bacterial_spot",
+   "truth": "Peach Bacterial Spot",
+   "title": "File:Planting guide (16387288402).jpg",
+   "author": "Bountiful Ridge Nurseries.; Henry G. Gilbert Nursery and Seed Trade Catalog Coll",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Planting_guide_(16387288402).jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.181
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.114
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.059
+    },
+    {
+     "name": "Healthy Soybean",
+     "label": "Soybean___healthy",
+     "p": 0.039
+    }
+   ]
+  },
+  {
+   "img": "26.jpg",
+   "term": "strawberry leaf scorch",
+   "truthLabel": "Strawberry___Leaf_scorch",
+   "truth": "Strawberry Leaf Scorch",
+   "title": "File:Planting guide (16388257055).jpg",
+   "author": "Bountiful Ridge Nurseries.; Henry G. Gilbert Nursery and Seed Trade Catalog Coll",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Planting_guide_(16388257055).jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.156
+    },
+    {
+     "name": "Healthy Tomato",
+     "label": "Tomato___healthy",
+     "p": 0.087
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.061
+    },
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.049
+    }
+   ]
+  },
+  {
+   "img": "27.jpg",
+   "term": "strawberry leaf scorch",
+   "truthLabel": "Strawberry___Leaf_scorch",
+   "truth": "Strawberry Leaf Scorch",
+   "title": "File:Rayner's 1945 berry book (15770471223).jpg",
+   "author": "Henry G. Gilbert Nursery and Seed Trade Catalog Collection.; Rayner Bros., Inc.",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rayner%27s_1945_berry_book_(15770471223).jpg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.456
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.076
+    },
+    {
+     "name": "Tomato Yellow Leaf Curl Virus",
+     "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+     "p": 0.058
+    },
+    {
+     "name": "Healthy Soybean",
+     "label": "Soybean___healthy",
+     "p": 0.037
+    }
+   ]
+  },
+  {
+   "img": "28.jpg",
+   "term": "strawberry leaf scorch",
+   "truthLabel": "Strawberry___Leaf_scorch",
+   "truth": "Strawberry Leaf Scorch",
+   "title": "File:Planting guide (16388254775).jpg",
+   "author": "Bountiful Ridge Nurseries.; Henry G. Gilbert Nursery and Seed Trade Catalog Coll",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Planting_guide_(16388254775).jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.163
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.092
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.078
+    },
+    {
+     "name": "Grape Leaf Blight",
+     "label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+     "p": 0.063
+    }
+   ]
+  },
+  {
+   "img": "29.jpg",
+   "term": "tomato leaf healthy",
+   "truthLabel": "Tomato___healthy",
+   "truth": "Healthy Tomato",
+   "title": "File:Tomato After The Rain (215738181).jpeg",
+   "author": "Igal Marcelo Zimmt",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomato_After_The_Rain_(215738181).jpeg",
+   "level": "medium",
+   "top": [
+    {
+     "name": "Squash Powdery Mildew",
+     "label": "Squash___Powdery_mildew",
+     "p": 0.734
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.036
+    },
+    {
+     "name": "Tomato Mosaic Virus",
+     "label": "Tomato___Tomato_mosaic_virus",
+     "p": 0.022
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.016
+    }
+   ]
+  },
+  {
+   "img": "30.jpg",
+   "term": "tomato leaf healthy",
+   "truthLabel": "Tomato___healthy",
+   "truth": "Healthy Tomato",
+   "title": "File:Pepper infected with the tomato chlorotic spot virus (TCSV) used by U S Department of Agriculture (USDA) Agricultural Research Service (ARS) scientists from the U S Horticultural Research Laboratory, in Fort (20210225-ARS-LSC-1552).jpg",
+   "author": "USDAgov",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pepper_infected_with_the_tomato_chlorotic_spot_virus_(TCSV)_used_by_U_S_Department_of_Agriculture_(USDA)_Agricultural_Research_Service_(ARS)_scientists_from_the_U_S_Horticultural_Research_Laboratory,_in_Fort_(20210225-ARS-LSC-1552).jpg",
+   "level": "high",
+   "top": [
+    {
+     "name": "Healthy Bell Pepper",
+     "label": "Pepper,_bell___healthy",
+     "p": 0.949
+    },
+    {
+     "name": "Healthy Tomato",
+     "label": "Tomato___healthy",
+     "p": 0.011
+    },
+    {
+     "name": "Bell Pepper Bacterial Spot",
+     "label": "Pepper,_bell___Bacterial_spot",
+     "p": 0.011
+    },
+    {
+     "name": "Tomato Spider Mites",
+     "label": "Tomato___Spider_mites Two-spotted_spider_mite",
+     "p": 0.003
+    }
+   ]
+  },
+  {
+   "img": "31.jpg",
+   "term": "tomato leaf healthy",
+   "truthLabel": "Tomato___healthy",
+   "truth": "Healthy Tomato",
+   "title": "File:Muttukakaly.jpg",
+   "author": "Amazing coders",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Muttukakaly.jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.183
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.141
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.079
+    },
+    {
+     "name": "Apple Scab",
+     "label": "Apple___Apple_scab",
+     "p": 0.056
+    }
+   ]
+  },
+  {
+   "img": "32.jpg",
+   "term": "apple leaf healthy",
+   "truthLabel": "Apple___healthy",
+   "truth": "Healthy Apple",
+   "title": "File:Healthy-nature-apple-leaf (24326106195).jpg",
+   "author": "www.Pixel.la Free Stock Photos",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Healthy-nature-apple-leaf_(24326106195).jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.361
+    },
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.324
+    },
+    {
+     "name": "Healthy Blueberry",
+     "label": "Blueberry___healthy",
+     "p": 0.148
+    },
+    {
+     "name": "Healthy Cherry",
+     "label": "Cherry_(including_sour)___healthy",
+     "p": 0.046
+    }
+   ]
+  },
+  {
+   "img": "33.jpg",
+   "term": "apple leaf healthy",
+   "truthLabel": "Apple___healthy",
+   "truth": "Healthy Apple",
+   "title": "File:Manns' superior seeds (16202668740).jpg",
+   "author": "Henry G. Gilbert Nursery and Seed Trade Catalog Collection.; J. Manns &amp; Co.",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manns%27_superior_seeds_(16202668740).jpg",
+   "level": "low",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "label": "Peach___healthy",
+     "p": 0.302
+    },
+    {
+     "name": "Healthy Apple",
+     "label": "Apple___healthy",
+     "p": 0.08
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.07
+    },
+    {
+     "name": "Healthy Tomato",
+     "label": "Tomato___healthy",
+     "p": 0.062
+    }
+   ]
+  }
+ ]
+}
