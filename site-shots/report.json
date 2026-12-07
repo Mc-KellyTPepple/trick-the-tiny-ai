@@ -1,6 +1,6 @@
 {
  "base": "https://mckelly-pepple.vercel.app",
- "at": "2026-12-07T11:32:56.912Z",
+ "at": "2026-12-07T11:46:48.401Z",
  "pages": [
   {
    "page": "/",
@@ -16,6 +16,7 @@
     "/McKelly-Pepple-CV.pdf",
     "/trick-the-tiny-ai",
     "/edgar-analyst",
+    "/reliability",
     "/rag-evalkit",
     "/data-analyst",
     "/model-lab",
@@ -25,8 +26,7 @@
     "/pytorch-pets",
     "/plant-disease",
     "/habit-tracker",
-    "/animal-classifier",
-    "/reliability"
+    "/animal-classifier"
    ]
   },
   {
@@ -184,6 +184,7 @@
     "/McKelly-Pepple-CV.pdf",
     "/trick-the-tiny-ai",
     "/edgar-analyst",
+    "/reliability",
     "/rag-evalkit",
     "/data-analyst",
     "/model-lab",
@@ -193,8 +194,7 @@
     "/pytorch-pets",
     "/plant-disease",
     "/habit-tracker",
-    "/animal-classifier",
-    "/reliability"
+    "/animal-classifier"
    ]
   },
   {
