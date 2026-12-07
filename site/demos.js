@@ -14,7 +14,8 @@ async function demo(name, path, steps) {
   const t0 = Date.now(); let ok = true, note = "";
   try {
     await page.goto(BASE + path, { waitUntil: "domcontentloaded", timeout: 60000 });
-    await page.locator("text=/awake|ready/i").first().waitFor({ timeout: 180000 });
+    await page.locator("text=/server is awake|backend is awake|is awake/i").first().waitFor({ timeout: 240000 });
+    await page.addStyleTag({ content: ".siteHeader{position:static !important}" });
     await page.waitForTimeout(800);
     await steps(page);
   } catch (e) { ok = false; note = String(e).slice(0, 300); }
@@ -41,6 +42,7 @@ await demo("data-analyst", "/data-analyst", async (p) => {
   await busyDone(p, "Working…");
 });
 await demo("model-lab", "/model-lab", async (p) => {
+  await p.locator(".mlSample").nth(1).waitFor({ timeout: 120000 });
   await p.locator(".mlSample").nth(1).click();
   await p.getByRole("button", { name: "Train and test models" }).waitFor({ timeout: 60000 });
   await p.getByRole("button", { name: "Train and test models" }).click();
