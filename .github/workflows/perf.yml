@@ -1,0 +1,15 @@
+name: perf
+on: workflow_dispatch
+jobs:
+  perf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node site/perf.js
+        env:
+          BASE: https://mckelly-pepple.vercel.app
