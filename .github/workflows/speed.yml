@@ -1,0 +1,16 @@
+name: speed
+on: workflow_dispatch
+jobs:
+  speed:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for i in 1 2 3; do
+            for p in / /trick-the-tiny-ai /reliability /edgar-analyst /plant-disease /animal-classifier /_next/static/chunks/main.js; do
+              curl -s -o /dev/null -w "run$i $p status=%{http_code} ttfb=%{time_starttransfer}s total=%{time_total}s size=%{size_download}B cache=%header{x-vercel-cache}\n" -H "Accept-Encoding: gzip, br" --compressed "https://mckelly-pepple.vercel.app$p"
+            done
+          done
+          echo "--- www/dns"
+          curl -s -o /dev/null -w "dns=%{time_namelookup}s connect=%{time_connect}s tls=%{time_appconnect}s\n" https://mckelly-pepple.vercel.app/
+          echo "--- heavy assets on home"
+          curl -s https://mckelly-pepple.vercel.app/ | grep -o 'src="[^"]*"' | sort -u | head -40
