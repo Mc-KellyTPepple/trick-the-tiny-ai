@@ -10,6 +10,6 @@ jobs:
         with: { node-version: 22 }
       - run: npm install --no-save playwright --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
-      - run: node site/perf.js
+      - run: node site/perf.cjs
         env:
           BASE: https://mckelly-pepple.vercel.app
