@@ -1,0 +1,824 @@
+{
+ "pages": [
+  {
+   "path": "/",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Mc-Kelly Pepple | Applied AI / AI Systems Engineer",
+   "desc": 172,
+   "h1": 1,
+   "lang": "en",
+   "og": true,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 142,
+   "animNames": [
+    "rise",
+    "portraitPlateIn",
+    "portraitIn",
+    "portraitFloat",
+    "pcReveal",
+    "pcLine"
+   ]
+  },
+  {
+   "path": "/animal-classifier",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Animal Image Classifier | Mc-Kelly Pepple",
+   "desc": 138,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 2,
+   "animNames": [
+    "htPulse",
+    "htSlide"
+   ]
+  },
+  {
+   "path": "/ask-your-files",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Ask Your Files (RAG) | Mc-Kelly Pepple",
+   "desc": 132,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 2,
+   "animNames": [
+    "htPulse",
+    "htSlide"
+   ]
+  },
+  {
+   "path": "/data-analyst",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Data Analyst Agent | Mc-Kelly Pepple",
+   "desc": 199,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 1,
+   "animations": 4,
+   "animNames": [
+    "CSSTransition",
+    "htPulse",
+    "htSlide",
+    "eaPulse"
+   ]
+  },
+  {
+   "path": "/doc-extract",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Doc Extract | Mc-Kelly Pepple",
+   "desc": 216,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 1,
+   "animations": 4,
+   "animNames": [
+    "CSSTransition",
+    "htPulse",
+    "htSlide",
+    "eaPulse"
+   ]
+  },
+  {
+   "path": "/edgar-analyst",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "EDGAR Analyst | Mc-Kelly Pepple",
+   "desc": 199,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 6,
+   "animNames": [
+    "CSSTransition",
+    "htPulse",
+    "htSlide",
+    "eaPulse"
+   ]
+  },
+  {
+   "path": "/rag-evalkit",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "rag-evalkit | Mc-Kelly Pepple",
+   "desc": 186,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/pytorch-pets",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "PyTorch Pets Fine-tuning | Mc-Kelly Pepple",
+   "desc": 150,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/trick-the-tiny-ai",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Trick the Tiny AI | Mc-Kelly Pepple",
+   "desc": 199,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/trick-the-tiny-ai/write-up",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "A tiny AI that calls tools too eagerly: what 160 pre-registered tests showed | Mc-Kelly Pepple",
+   "desc": 187,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/habit-tracker",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Habit Tracker | Mc-Kelly Pepple",
+   "desc": 209,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/model-lab",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Model Lab | Mc-Kelly Pepple",
+   "desc": 272,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 4,
+   "animNames": [
+    "CSSTransition",
+    "htPulse",
+    "htSlide",
+    "eaPulse"
+   ]
+  },
+  {
+   "path": "/reliability",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Reliability scorecard | Mc-Kelly Pepple",
+   "desc": 112,
+   "h1": 1,
+   "lang": "en",
+   "og": true,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/plant-disease",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Plant Disease Detection AI | Mc-Kelly Pepple",
+   "desc": 157,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 2,
+   "animNames": [
+    "htPulse",
+    "htSlide"
+   ]
+  },
+  {
+   "path": "/voice-to-tasks",
+   "view": "desktop",
+   "status": 200,
+   "errs": [],
+   "title": "Voice to Tasks | Mc-Kelly Pepple",
+   "desc": 213,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 4,
+   "animNames": [
+    "CSSTransition",
+    "htPulse",
+    "htSlide",
+    "eaPulse"
+   ]
+  },
+  {
+   "path": "/",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Mc-Kelly Pepple | Applied AI / AI Systems Engineer",
+   "desc": 172,
+   "h1": 1,
+   "lang": "en",
+   "og": true,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 140,
+   "animNames": [
+    "rise",
+    "portraitPlateIn",
+    "portraitIn",
+    "portraitFloat",
+    "pcReveal",
+    "pcLine"
+   ]
+  },
+  {
+   "path": "/animal-classifier",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Animal Image Classifier | Mc-Kelly Pepple",
+   "desc": 138,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 2,
+   "animNames": [
+    "htPulse",
+    "htSlide"
+   ]
+  },
+  {
+   "path": "/ask-your-files",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Ask Your Files (RAG) | Mc-Kelly Pepple",
+   "desc": 132,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 2,
+   "animNames": [
+    "htPulse",
+    "htSlide"
+   ]
+  },
+  {
+   "path": "/data-analyst",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Data Analyst Agent | Mc-Kelly Pepple",
+   "desc": 199,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 1,
+   "animations": 4,
+   "animNames": [
+    "CSSTransition",
+    "htPulse",
+    "htSlide",
+    "eaPulse"
+   ]
+  },
+  {
+   "path": "/doc-extract",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Doc Extract | Mc-Kelly Pepple",
+   "desc": 216,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 1,
+   "animations": 4,
+   "animNames": [
+    "CSSTransition",
+    "htPulse",
+    "htSlide",
+    "eaPulse"
+   ]
+  },
+  {
+   "path": "/edgar-analyst",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "EDGAR Analyst | Mc-Kelly Pepple",
+   "desc": 199,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 6,
+   "animNames": [
+    "CSSTransition",
+    "htPulse",
+    "htSlide",
+    "eaPulse"
+   ]
+  },
+  {
+   "path": "/rag-evalkit",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "rag-evalkit | Mc-Kelly Pepple",
+   "desc": 186,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/pytorch-pets",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "PyTorch Pets Fine-tuning | Mc-Kelly Pepple",
+   "desc": 150,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/trick-the-tiny-ai",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Trick the Tiny AI | Mc-Kelly Pepple",
+   "desc": 199,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/trick-the-tiny-ai/write-up",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "A tiny AI that calls tools too eagerly: what 160 pre-registered tests showed | Mc-Kelly Pepple",
+   "desc": 187,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/habit-tracker",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Habit Tracker | Mc-Kelly Pepple",
+   "desc": 209,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/model-lab",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Model Lab | Mc-Kelly Pepple",
+   "desc": 272,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 5,
+   "animNames": [
+    "CSSTransition",
+    "htPulse",
+    "htSlide",
+    "eaPulse",
+    "eaFade"
+   ]
+  },
+  {
+   "path": "/reliability",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Reliability scorecard | Mc-Kelly Pepple",
+   "desc": 112,
+   "h1": 1,
+   "lang": "en",
+   "og": true,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 0,
+   "animNames": []
+  },
+  {
+   "path": "/plant-disease",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Plant Disease Detection AI | Mc-Kelly Pepple",
+   "desc": 157,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 2,
+   "animNames": [
+    "htPulse",
+    "htSlide"
+   ]
+  },
+  {
+   "path": "/voice-to-tasks",
+   "view": "mobile",
+   "status": 200,
+   "errs": [],
+   "title": "Voice to Tasks | Mc-Kelly Pepple",
+   "desc": 213,
+   "h1": 1,
+   "lang": "en",
+   "og": false,
+   "canonical": true,
+   "icon": true,
+   "imgsBroken": [],
+   "imgsNoAlt": 0,
+   "invisibleAfterScroll": 0,
+   "animations": 4,
+   "animNames": [
+    "CSSTransition",
+    "htPulse",
+    "htSlide",
+    "eaPulse"
+   ]
+  }
+ ],
+ "broken": [],
+ "motion": {
+  "cardsByScroll": [
+   [
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    }
+   ],
+   [
+    {
+     "inView": true,
+     "op": 0.55,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    }
+   ],
+   [
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    }
+   ],
+   [
+    {
+     "inView": false,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": false,
+     "op": 0,
+     "tf": "moved"
+    }
+   ],
+   [
+    {
+     "inView": false,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": false,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": false,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    }
+   ],
+   [
+    {
+     "inView": false,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": false,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": false,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": false,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": false,
+     "op": 1,
+     "tf": "none"
+    },
+    {
+     "inView": true,
+     "op": 1,
+     "tf": "none"
+    }
+   ]
+  ]
+ }
+}
