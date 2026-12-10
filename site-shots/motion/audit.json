@@ -15,6 +15,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 142,
    "animNames": [
     "rise",
@@ -40,6 +41,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 2,
    "animNames": [
     "htPulse",
@@ -61,6 +63,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 2,
    "animNames": [
     "htPulse",
@@ -82,6 +85,9 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 1,
+   "hiddenWho": [
+    "INPUT. | "
+   ],
    "animations": 4,
    "animNames": [
     "CSSTransition",
@@ -105,6 +111,9 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 1,
+   "hiddenWho": [
+    "INPUT. | "
+   ],
    "animations": 4,
    "animNames": [
     "CSSTransition",
@@ -128,6 +137,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 6,
    "animNames": [
     "CSSTransition",
@@ -151,6 +161,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -169,6 +180,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -187,6 +199,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -199,12 +212,13 @@
    "desc": 187,
    "h1": 1,
    "lang": "en",
-   "og": false,
+   "og": true,
    "canonical": true,
    "icon": true,
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -223,6 +237,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -241,6 +256,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 4,
    "animNames": [
     "CSSTransition",
@@ -264,6 +280,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -282,6 +299,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 2,
    "animNames": [
     "htPulse",
@@ -303,6 +321,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 4,
    "animNames": [
     "CSSTransition",
@@ -326,6 +345,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 140,
    "animNames": [
     "rise",
@@ -351,6 +371,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 2,
    "animNames": [
     "htPulse",
@@ -372,6 +393,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 2,
    "animNames": [
     "htPulse",
@@ -393,6 +415,9 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 1,
+   "hiddenWho": [
+    "INPUT. | "
+   ],
    "animations": 4,
    "animNames": [
     "CSSTransition",
@@ -416,6 +441,9 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 1,
+   "hiddenWho": [
+    "INPUT. | "
+   ],
    "animations": 4,
    "animNames": [
     "CSSTransition",
@@ -439,6 +467,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 6,
    "animNames": [
     "CSSTransition",
@@ -462,6 +491,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -480,6 +510,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -498,6 +529,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -516,6 +548,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -534,6 +567,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -552,13 +586,13 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
-   "animations": 5,
+   "hiddenWho": [],
+   "animations": 4,
    "animNames": [
     "CSSTransition",
     "htPulse",
     "htSlide",
-    "eaPulse",
-    "eaFade"
+    "eaPulse"
    ]
   },
   {
@@ -576,6 +610,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 0,
    "animNames": []
   },
@@ -594,6 +629,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 2,
    "animNames": [
     "htPulse",
@@ -615,6 +651,7 @@
    "imgsBroken": [],
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
+   "hiddenWho": [],
    "animations": 4,
    "animNames": [
     "CSSTransition",
