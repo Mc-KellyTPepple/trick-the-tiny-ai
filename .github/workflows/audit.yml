@@ -1,0 +1,21 @@
+name: audit
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node site/audit.cjs
+        env:
+          BASE: https://mckelly-pepple.vercel.app
+      - run: |
+          git config user.name "audit"; git config user.email "audit@users.noreply.github.com"
+          git add site-shots/motion; git commit -m "audit shots [skip ci]" || echo none
+          git pull --rebase -q origin main || true; git push origin HEAD:main
