@@ -587,12 +587,13 @@
    "imgsNoAlt": 0,
    "invisibleAfterScroll": 0,
    "hiddenWho": [],
-   "animations": 4,
+   "animations": 5,
    "animNames": [
     "CSSTransition",
     "htPulse",
     "htSlide",
-    "eaPulse"
+    "eaPulse",
+    "eaFade"
    ]
   },
   {
