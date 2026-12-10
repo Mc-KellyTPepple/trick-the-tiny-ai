@@ -26,13 +26,13 @@ const BASE = process.env.BASE;
       const info = await page.evaluate(() => {
         const q = (s) => document.querySelector(s);
         const imgs = [...document.images];
-        const hidden = [...document.querySelectorAll("main *")].filter((e) => { const cs = getComputedStyle(e); return cs.opacity === "0" && cs.visibility !== "hidden" && e.getBoundingClientRect().height > 20 && !e.closest("[hidden],details:not([open])") && !e.closest(".srOnly"); }).length;
+        const hiddenEls = [...document.querySelectorAll("main *")].filter((e) => { const cs = getComputedStyle(e); return cs.opacity === "0" && cs.visibility !== "hidden" && e.getBoundingClientRect().height > 20 && !e.closest("[hidden],details:not([open])") && !e.closest(".srOnly"); }); const hidden = hiddenEls.length; window.__h = hiddenEls.map((e) => e.tagName + "." + String(e.className).slice(0, 60) + " | " + (e.textContent || "").trim().slice(0, 50));
         const anims = document.getAnimations();
         return {
           title: document.title, desc: q('meta[name=description]')?.content?.length || 0, h1: document.querySelectorAll("h1").length, lang: document.documentElement.lang,
           og: !!q('meta[property="og:image"]'), canonical: !!q('link[rel=canonical]'), icon: !!q('link[rel~=icon]'),
           imgsBroken: imgs.filter((i) => i.complete && i.naturalWidth === 0).map((i) => i.src.slice(-50)), imgsNoAlt: imgs.filter((i) => !i.hasAttribute("alt")).length,
-          invisibleAfterScroll: hidden, animations: anims.length, animNames: [...new Set(anims.map((a) => a.animationName || a.constructor.name))].slice(0, 6),
+          invisibleAfterScroll: hidden, hiddenWho: window.__h, animations: anims.length, animNames: [...new Set(anims.map((a) => a.animationName || a.constructor.name))].slice(0, 6),
           links: [...document.querySelectorAll("a[href]")].map((a) => a.getAttribute("href")).filter((h) => h.startsWith("/") && !h.startsWith("//")).map((h) => h.split("#")[0] || "/"),
         };
       });
@@ -58,7 +58,7 @@ const BASE = process.env.BASE;
   for (const l of [...seen]) { const r = await fetch(BASE + l, { redirect: "manual" }); if (r.status >= 400) out.broken.push([l, r.status]); }
   fs.writeFileSync("site-shots/motion/audit.json", JSON.stringify(out, null, 1));
   console.log(JSON.stringify({ pages: out.pages.length, broken: out.broken, motion: out.motion }, null, 0));
-  for (const p of out.pages) { const bad = p.errs.length || p.imgsBroken.length || p.imgsNoAlt || p.h1 !== 1 || !p.desc || !p.og || !p.canonical || !p.icon || p.invisibleAfterScroll || p.status !== 200 || !p.lang; if (bad) console.log("ISSUE", JSON.stringify({ path: p.path, view: p.view, status: p.status, errs: p.errs, imgsBroken: p.imgsBroken, imgsNoAlt: p.imgsNoAlt, h1: p.h1, desc: p.desc, og: p.og, canonical: p.canonical, icon: p.icon, lang: p.lang, invisible: p.invisibleAfterScroll })); }
+  for (const p of out.pages) { const bad = p.errs.length || p.imgsBroken.length || p.imgsNoAlt || p.h1 !== 1 || !p.desc || !p.og || !p.canonical || !p.icon || p.invisibleAfterScroll || p.status !== 200 || !p.lang; if (bad) console.log("ISSUE", JSON.stringify({ path: p.path, view: p.view, status: p.status, errs: p.errs, imgsBroken: p.imgsBroken, imgsNoAlt: p.imgsNoAlt, h1: p.h1, desc: p.desc, og: p.og, canonical: p.canonical, icon: p.icon, lang: p.lang, invisible: p.invisibleAfterScroll, who: p.hiddenWho })); }
   console.log("ANIM", JSON.stringify(out.pages.filter((p) => p.view === "desktop").map((p) => [p.path, p.animations, p.animNames])));
   await b.close();
 })();
