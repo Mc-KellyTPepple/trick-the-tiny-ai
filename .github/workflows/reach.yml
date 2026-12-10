@@ -1,0 +1,12 @@
+name: reach
+on: workflow_dispatch
+jobs:
+  reach:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://mckelly-pepple.vercel.app/ https://mckelly-pepple.onrender.com/ https://mckelly-pepple.onrender.com/McKelly-Pepple-CV.pdf; do
+            for i in 1 2 3; do
+              curl -s -o /dev/null -m 20 -w "$u run$i status=%{http_code} dns=%{time_namelookup}s connect=%{time_connect}s ttfb=%{time_starttransfer}s ip=%{remote_ip}\n" "$u" || echo "$u run$i FAILED"
+            done
+          done
