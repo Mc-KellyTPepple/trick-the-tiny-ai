@@ -6,7 +6,7 @@ jobs:
     steps:
       - run: |
           B=https://mc-kellytpepple.github.io
-          for p in / /trick-the-tiny-ai/ /edgar-analyst/ /reliability/ /McKelly-Pepple-CV.pdf /demo-shots/edgar.webp /sitemap.xml /robots.txt; do
+          for p in /trick-the-tiny-ai /edgar-analyst /reliability /data-analyst /doc-extract /habit-tracker /plant-disease /animal-classifier /pytorch-pets /rag-evalkit /ask-your-files /model-lab /voice-to-tasks /nonexistent-page; do
             curl -s -o /dev/null -m 20 -w "$p status=%{http_code} size=%{size_download}B ttfb=%{time_starttransfer}s type=%{content_type}\n" "$B$p"
           done
           echo "--- home checks"
