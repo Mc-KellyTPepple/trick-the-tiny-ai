@@ -5,8 +5,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for u in https://mckelly-pepple.vercel.app/ https://mckelly-pepple.onrender.com/ https://mckelly-pepple.onrender.com/McKelly-Pepple-CV.pdf; do
-            for i in 1 2 3; do
-              curl -s -o /dev/null -m 20 -w "$u run$i status=%{http_code} dns=%{time_namelookup}s connect=%{time_connect}s ttfb=%{time_starttransfer}s ip=%{remote_ip}\n" "$u" || echo "$u run$i FAILED"
-            done
+          B=https://mc-kellytpepple.github.io
+          for p in / /trick-the-tiny-ai/ /edgar-analyst/ /reliability/ /McKelly-Pepple-CV.pdf /demo-shots/edgar.webp /sitemap.xml /robots.txt; do
+            curl -s -o /dev/null -m 20 -w "$p status=%{http_code} size=%{size_download}B ttfb=%{time_starttransfer}s type=%{content_type}\n" "$B$p"
           done
+          echo "--- home checks"
+          curl -s $B/ | grep -o '<title>[^<]*</title>' | head -1
+          curl -s $B/ | grep -c 'onrender.com' | sed 's/^/onrender mentions: /'
