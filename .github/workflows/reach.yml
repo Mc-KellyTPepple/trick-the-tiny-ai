@@ -5,10 +5,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          B=https://mc-kellytpepple.github.io
-          for p in /trick-the-tiny-ai /edgar-analyst /reliability /data-analyst /doc-extract /habit-tracker /plant-disease /animal-classifier /pytorch-pets /rag-evalkit /ask-your-files /model-lab /voice-to-tasks /nonexistent-page; do
-            curl -s -o /dev/null -m 20 -w "$p status=%{http_code} size=%{size_download}B ttfb=%{time_starttransfer}s type=%{content_type}\n" "$B$p"
+          for B in https://mc-kellytpepple.github.io https://mckelly-pepple.vercel.app; do
+            echo "=== $B"
+            curl -s -o /dev/null -w "home status=%{http_code} ttfb=%{time_starttransfer}s\n" $B/
+            curl -s $B/ > h.html
+            echo "canonical: $(grep -o '<link rel="canonical"[^>]*>' h.html | head -1)"
+            echo "og:image: $(grep -o 'property="og:image" content="[^"]*"' h.html | head -1)"
+            echo "footer: $(grep -o 'This site has [a-z]* addresses' h.html | head -1) | onrender mentions: $(grep -c 'mckelly-pepple.onrender.com' h.html)"
+            curl -s $B/sitemap.xml | grep -o '<loc>[^<]*</loc>' | head -2
+            curl -s $B/robots.txt | grep -i sitemap
+            for p in /edgar-analyst /reliability /McKelly-Pepple-CV.pdf; do curl -s -o /dev/null -w "$p status=%{http_code}\n" $B$p; done
           done
-          echo "--- home checks"
-          curl -s $B/ | grep -o '<title>[^<]*</title>' | head -1
-          curl -s $B/ | grep -c 'onrender.com' | sed 's/^/onrender mentions: /'
