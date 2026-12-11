@@ -1,0 +1,17 @@
+name: gpprobes
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s https://api.globalping.io/v1/probes -o probes.json
+          python3 - <<'P'
+          import json
+          d=json.load(open("probes.json"))
+          print("total probes",len(d))
+          ng=[p for p in d if p["location"]["country"]=="NG"]
+          print("NG probes",len(ng))
+          for p in ng:
+              l=p["location"]; print(l.get("city"),"| AS",l.get("asn"),"|",l.get("network"),"| tags",p.get("tags"),"| ver",p.get("version"))
+          P
