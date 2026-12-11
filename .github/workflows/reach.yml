@@ -6,13 +6,6 @@ jobs:
     steps:
       - run: |
           for B in https://mc-kellytpepple.github.io https://mckelly-pepple.vercel.app; do
-            echo "=== $B"
-            curl -s -o /dev/null -w "home status=%{http_code} ttfb=%{time_starttransfer}s\n" $B/
-            curl -s $B/ > h.html
-            echo "canonical: $(grep -o '<link rel="canonical"[^>]*>' h.html | head -1)"
-            echo "og:image: $(grep -o 'property="og:image" content="[^"]*"' h.html | head -1)"
-            echo "footer: $(grep -o 'This site has [a-z]* addresses' h.html | head -1) | onrender mentions: $(grep -c 'mckelly-pepple.onrender.com' h.html)"
-            curl -s $B/sitemap.xml | grep -o '<loc>[^<]*</loc>' | head -2
-            curl -s $B/robots.txt | grep -i sitemap
-            for p in /edgar-analyst /reliability /McKelly-Pepple-CV.pdf; do curl -s -o /dev/null -w "$p status=%{http_code}\n" $B$p; done
+            curl -s -o og.bin -w "$B/opengraph-image status=%{http_code} type=%{content_type} size=%{size_download}\n" "$B/opengraph-image?9f9a12c3aa81d81e"
+            file og.bin
           done
