@@ -6,6 +6,10 @@ jobs:
     steps:
       - run: |
           for B in https://mc-kellytpepple.github.io https://mckelly-pepple.vercel.app; do
-            curl -s -o og.bin -w "$B/opengraph-image status=%{http_code} type=%{content_type} size=%{size_download}\n" "$B/opengraph-image?9f9a12c3aa81d81e"
-            file og.bin
+            echo "=== $B"
+            for p in / /edgar-analyst /trick-the-tiny-ai; do
+              echo "$p og: $(curl -s $B$p | grep -o 'property="og:image" content="[^"]*"' | head -1) | twitter: $(curl -s $B$p | grep -o 'name="twitter:image" content="[^"]*"' | head -1)"
+            done
+            curl -s -o og.bin -w "og-share.png status=%{http_code} type=%{content_type} size=%{size_download}\n" "$B/og-share.png"
+            curl -s -o /dev/null -w "old /opengraph-image status=%{http_code}\n" "$B/opengraph-image"
           done
