@@ -1,0 +1,32 @@
+name: world
+on: workflow_dispatch
+jobs:
+  w:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 - <<'P'
+          import json,time,urllib.request
+          CC=["US","CA","GB","DE","FR","NL","IN","SG","JP","AU","BR","ZA","AE","KE","NG","EG","ID","MX"]
+          def call(path,body=None):
+              req=urllib.request.Request("https://api.globalping.io/v1"+path,data=json.dumps(body).encode() if body else None,headers={"Content-Type":"application/json","User-Agent":"portfolio-check"})
+              return json.load(urllib.request.urlopen(req,timeout=60))
+          res={}
+          for host in ["mc-kellytpepple.github.io","mckelly-pepple.vercel.app"]:
+              m=call("/measurements",{"type":"http","target":host,"locations":[{"country":c,"limit":2} for c in CC],"measurementOptions":{"protocol":"HTTPS","request":{"path":"/","method":"GET"}}})
+              for _ in range(40):
+                  r=call("/measurements/"+m["id"])
+                  if r["status"]!="in-progress": break
+                  time.sleep(3)
+              res[host]=r["results"]
+          for host,rs in res.items():
+              print("=== ",host)
+              ok=0;tot=0
+              for x in rs:
+                  p=x["probe"];rr=x["result"]
+                  code=rr.get("statusCode"); t=(rr.get("timings") or {}).get("total")
+                  good= code==200
+                  tot+=1; ok+=good
+                  print("ROW",p["country"],p.get("city"),"|",p.get("network"),"|",code,"|",t,"ms|",rr.get("status"),(rr.get("rawOutput") or "")[:0])
+              print("SUMMARY",host,ok,"of",tot,"probes returned 200")
+          P
