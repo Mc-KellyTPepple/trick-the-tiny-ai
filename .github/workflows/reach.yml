@@ -5,11 +5,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for B in https://mc-kellytpepple.github.io https://mckelly-pepple.vercel.app; do
+          G=https://mc-kellytpepple.github.io
+          paths=$(curl -s $G/sitemap.xml | grep -o '<loc>[^<]*</loc>' | sed 's#<loc>##;s#</loc>##' | sed "s#$G##")
+          echo "sitemap urls: $(echo "$paths" | wc -l)"
+          for B in $G https://mckelly-pepple.vercel.app; do
             echo "=== $B"
-            for p in / /edgar-analyst /trick-the-tiny-ai; do
-              echo "$p og: $(curl -s $B$p | grep -o 'property="og:image" content="[^"]*"' | head -1) | twitter: $(curl -s $B$p | grep -o 'name="twitter:image" content="[^"]*"' | head -1)"
+            for p in $paths; do
+              h=$(curl -s "$B${p:-/}")
+              c=$(echo "$h" | grep -o '<link rel="canonical" href="[^"]*"' | head -1 | sed 's/.*href=//')
+              u=$(echo "$h" | grep -o 'property="og:url" content="[^"]*"' | head -1 | sed 's/.*content=//')
+              r=$(echo "$h" | grep -o '<meta name="robots" content="[^"]*"' | head -1)
+              v=$(echo "$h" | grep -c 'google-site-verification')
+              echo "PATH ${p:-/} canonical=$c ogurl=$u robots=[$r] gsv=$v"
             done
-            curl -s -o og.bin -w "og-share.png status=%{http_code} type=%{content_type} size=%{size_download}\n" "$B/og-share.png"
-            curl -s -o /dev/null -w "old /opengraph-image status=%{http_code}\n" "$B/opengraph-image"
           done
+          echo "=== other host mentions in home html"
+          curl -s $G/ | grep -o 'https://mckelly-pepple[a-z.-]*' | sort | uniq -c
+          curl -s $G/ | grep -o '"url":"[^"]*"' | sort -u | head -5
