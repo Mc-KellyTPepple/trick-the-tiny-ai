@@ -5,7 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for B in https://mc-kellytpepple.github.io https://mckelly-pepple.vercel.app; do
-            echo "=== $B"
-            curl -s $B/ | grep -o '<meta name="google-site-verification" content="[^"]*"'
-          done
+          G=https://mc-kellytpepple.github.io
+          curl -s -D - -o sm.xml -A "Googlebot/2.1 (+http://www.google.com/bot.html)" $G/sitemap.xml | grep -iE "^HTTP|content-type|content-length|content-encoding|x-robots"
+          echo "xml valid: $(python3 -c "import xml.dom.minidom,sys;d=xml.dom.minidom.parse('sm.xml');print('yes, urls=',len(d.getElementsByTagName('url')))" 2>&1 | tail -1)"
+          head -c 400 sm.xml; echo
+          echo "--- robots"; curl -s -A "Googlebot/2.1" $G/robots.txt
+          echo "--- home as Googlebot"; curl -s -o /dev/null -w "status=%{http_code}\n" -A "Googlebot/2.1 (+http://www.google.com/bot.html)" $G/
