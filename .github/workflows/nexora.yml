@@ -1,0 +1,18 @@
+name: nexora
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  n:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node site/nexora.cjs
+      - run: |
+          git config user.name "sitecheck"; git config user.email "sitecheck@users.noreply.github.com"
+          git add site-shots/nexora; git commit -m "nexora: look at the live site [skip ci]" || echo none
+          git pull --rebase -q origin main || true; git push origin HEAD:main
