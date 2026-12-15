@@ -7,7 +7,7 @@ jobs:
       - run: |
           chk(){ # url label
             for t in 1 2; do
-              r=$(curl -s -o /dev/null -L --max-time 100 -w "%{http_code} %{time_total}s" "$1" 2>&1); c=${r%% *}
+              r=$(curl -s -o /dev/null -L --max-time 100 -w "%{http_code} %{time_total}s" "$1" 2>&1 || true); c=${r%% *}
               [ "$c" = 200 ] && break; sleep 5
             done
             echo "$2 | $1 | $r"
