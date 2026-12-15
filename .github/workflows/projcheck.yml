@@ -1,0 +1,22 @@
+name: projcheck
+on: workflow_dispatch
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          chk(){ # url label
+            for t in 1 2; do
+              r=$(curl -s -o /dev/null -L --max-time 100 -w "%{http_code} %{time_total}s" "$1" 2>&1); c=${r%% *}
+              [ "$c" = 200 ] && break; sleep 5
+            done
+            echo "$2 | $1 | $r"
+          }
+          echo "== BACKENDS / external apps (cold start allowed, 100s)"
+          for u in https://edgar-analyst.onrender.com https://data-analyst-agent-mti6.onrender.com https://model-lab-u625.onrender.com https://rag-api-c6b1.onrender.com/health https://rag-frontend-swart-nu.vercel.app/ https://doc-extract-mvhp.onrender.com https://voice-to-tasks.onrender.com https://plant-disease-diagnosis-alvy.onrender.com/ https://my-first-ai-image-classifier.onrender.com/ https://habit-pings.onrender.com/ https://sentinel-vision-indol.vercel.app/ https://lightface-hybrid-ai.vercel.app/ https://talentmatch-ai-frontend.vercel.app/ https://nexorabusinessai.com/home; do chk $u ext; done
+          echo "== health endpoints"
+          for u in https://edgar-analyst.onrender.com/health https://data-analyst-agent-mti6.onrender.com/health https://model-lab-u625.onrender.com/health https://doc-extract-mvhp.onrender.com/health https://voice-to-tasks.onrender.com/health https://plant-disease-diagnosis-alvy.onrender.com/health https://my-first-ai-image-classifier.onrender.com/health https://habit-pings.onrender.com/health; do chk $u health; done
+          echo "== site pages on both hosts"
+          for H in https://mc-kellytpepple.github.io https://mckelly-pepple.vercel.app; do for p in "" trick-the-tiny-ai edgar-analyst rag-evalkit data-analyst model-lab ask-your-files doc-extract voice-to-tasks pytorch-pets plant-disease habit-tracker animal-classifier reliability; do chk "$H/$p" site; done; done
+          echo "== repos"
+          for r in edgar-analyst data-analyst-agent model-lab rag-platform doc-extract voice-to-tasks sentinel-vision plant-disease-diagnosis lightface-hybrid-api TalentMatch-AI habit-pings my-first-ai-image-classifier; do chk https://github.com/Mc-KellyTPepple/$r repo; done
