@@ -1,0 +1,20 @@
+name: uitest
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  u:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node site/ui.cjs 2>&1 | tee ui.txt
+      - run: |
+          git config user.name ui; git config user.email ui@users.noreply.github.com
+          rm -rf site-shots/ui; mkdir -p site-shots/ui; cp ui-shots/*.png site-shots/ui/ || true
+          git add site-shots/ui; git commit -m "ui shots [skip ci]" || echo none
+          git pull --rebase -q origin main || true; git push origin HEAD:main || true
