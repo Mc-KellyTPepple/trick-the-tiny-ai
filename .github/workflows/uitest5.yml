@@ -1,0 +1,22 @@
+name: uitest5
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  u:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node site/an.cjs 2>&1 | grep -E "^TRY"
+      - run: |
+          for u in https://sentinel-vision-api.onrender.com/health https://sentinel-vision-api.onrender.com/ https://rag-api-c6b1.onrender.com/health; do curl -s -m 100 -o b.txt -w "CURL $u %{http_code} %{time_total}s\n" $u; head -c 150 b.txt; echo; done
+      - run: |
+          git config user.name ui; git config user.email ui@users.noreply.github.com
+          rm -rf site-shots/ui5; mkdir -p site-shots/ui5; cp ui-shots/animal5_*.png site-shots/ui5/ || true
+          git add site-shots/ui5; git commit -m "ui5 [skip ci]" || echo none
+          git pull --rebase -q origin main || true; git push origin HEAD:main || true
