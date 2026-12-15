@@ -1,5 +1,5 @@
 import sys,subprocess
-subprocess.run([sys.executable,"-m","pip","install","-q","gradio_client"],check=True)
+subprocess.run([sys.executable,"-m","pip","install","-q","--break-system-packages","gradio_client"],check=True)
 from gradio_client import Client,handle_file
 for n,u,f in [("animal","https://my-first-ai-image-classifier.onrender.com/","site/ui-samples/catdog.jpg"),("plant","https://plant-disease-diagnosis-alvy.onrender.com/","site/ui-samples/leaf.jpg")]:
     print("#####",n,flush=True)
