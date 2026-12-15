@@ -1,0 +1,22 @@
+name: uitest4
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  u:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m venv v && v/bin/pip install -q gradio_client && v/bin/python -u site/gr.py 2>&1 | sed 's/^/GR /'
+      - run: node site/ext.cjs 2>&1 | tee ext.txt
+      - run: |
+          git config user.name ui; git config user.email ui@users.noreply.github.com
+          rm -rf site-shots/ui4; mkdir -p site-shots/ui4; cp ui-shots/*4.png site-shots/ui4/ || true
+          git add site-shots/ui4; git commit -m "ui4 shots [skip ci]" || echo none
+          git pull --rebase -q origin main || true; git push origin HEAD:main || true
