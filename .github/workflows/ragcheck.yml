@@ -5,9 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for i in 1 2 3 4; do
-            curl -s -m 90 -o b.txt -w "try $i: %{http_code} %{time_total}s\n" https://rag-api-c6b1.onrender.com/health || echo "try $i: curl exit $?"
-            head -c 200 b.txt; echo
-          done
-          curl -s -m 30 -I https://rag-api-c6b1.onrender.com/ | head -8
-          curl -s -m 30 -o /dev/null -w "frontend %{http_code}\n" https://rag-frontend-swart-nu.vercel.app/
+          set +e
+          curl -sv -m 20 https://rag-api-c6b1.onrender.com/health -o /dev/null 2>&1 | grep -E "Connected|HTTP/|timed out|Could not|SSL|subject|x-render|rndr" 
+          echo "exit=$?"
+          dig +short rag-api-c6b1.onrender.com
+          for i in 1 2 3; do curl -s -m 120 -o b.txt -w "try $i: %{http_code} %{time_total}s\n" https://rag-api-c6b1.onrender.com/health; [ -f b.txt ] && head -c 200 b.txt; echo; done
