@@ -5,9 +5,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for i in 1 2 3 4 5 6; do
-            for u in https://sentinel-vision-api.onrender.com/health https://rag-api-c6b1.onrender.com/health https://plant-disease-diagnosis-alvy.onrender.com/ https://lightface-hybrid-api.onrender.com/health; do
-              curl -s -m 90 -D h.txt -o b.txt -w "CK try$i $u %{http_code} %{time_total}s\n" $u; head -c 120 b.txt | tr '\n' ' '; echo; grep -i "retry-after\|x-render-routing" h.txt | tr '\n' ' '; echo
-            done
-            sleep 25
-          done
+          sleep 240
+          curl -s -m 120 -D h.txt -o b.txt -w "CK plant %{http_code} %{time_total}s\n" https://plant-disease-diagnosis-alvy.onrender.com/; grep -i "x-render-routing" h.txt; head -c 100 b.txt | tr '\n' ' '; echo
