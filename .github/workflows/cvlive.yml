@@ -1,0 +1,12 @@
+name: cvlive
+on: workflow_dispatch
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          for H in https://mc-kellytpepple.github.io https://mckelly-pepple.vercel.app; do
+            curl -s -L -o cv.pdf -w "CV $H %{http_code} %{size_download}\n" $H/McKelly-Pepple-CV.pdf
+            pdfinfo cv.pdf | grep -E "^Pages"; pdffonts cv.pdf | awk 'NR>2{print $1}' | sort -u | tr '\n' ' '; echo; pdftotext cv.pdf - | grep -c "Nexora AI"
+          done
