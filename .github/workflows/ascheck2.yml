@@ -1,0 +1,20 @@
+name: ascheck2
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  u:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node site/as.cjs 2>&1 | tee as.txt
+      - run: |
+          git config user.name ui; git config user.email ui@users.noreply.github.com
+          rm -rf site-shots/as; mkdir -p site-shots/as; cp ui-shots/as-*.png site-shots/as/ || true
+          git add site-shots/as; git commit -m "ascheck2 shots [skip ci]" || echo none
+          git pull --rebase -q origin main || true; git push origin HEAD:main || true
