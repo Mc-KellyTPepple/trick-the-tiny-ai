@@ -1,0 +1,36 @@
+name: ascheck
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check new page, MCP endpoint and existing pages
+        run: |
+          set +e
+          GH=https://mc-kellytpepple.github.io
+          VC=https://mckelly-pepple.vercel.app
+          fail=0
+          for base in $GH $VC; do
+            code=$(curl -s -o /tmp/p.html -w '%{http_code}' --max-time 60 $base/ask-my-work)
+            has=$(grep -c 'aiconnect-chat' /tmp/p.html)
+            echo "ask-my-work on $base: $code, chat element lines=$has"
+            [ "$code" = 200 ] && [ "$has" -ge 1 ] || fail=1
+          done
+          echo "--- existing pages on both hosts"
+          for p in "" animal-classifier ask-your-files data-analyst doc-extract edgar-analyst rag-evalkit pytorch-pets trick-the-tiny-ai trick-the-tiny-ai/write-up habit-tracker model-lab reliability plant-disease voice-to-tasks; do
+            for base in $GH $VC; do
+              code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 60 "$base/$p")
+              echo "$code $base/$p"
+              [ "$code" = 200 ] || fail=1
+            done
+          done
+          echo "--- MCP endpoint from the github.io origin"
+          M=$VC/api/mcp
+          echo "preflight:"; curl -s -i -X OPTIONS $M -H "Origin: $GH" -H "Access-Control-Request-Method: POST" -H "Access-Control-Request-Headers: content-type,mcp-method,mcp-name,idempotency-key" --max-time 60 | head -12
+          echo; echo "initialize:"; curl -s -X POST $M -H "Origin: $GH" -H 'content-type: application/json' --max-time 60 -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"ci","version":"1"}}}'
+          echo; echo "tools/list:"; curl -s -X POST $M -H "Origin: $GH" -H 'content-type: application/json' --max-time 60 -d '{"jsonrpc":"2.0","id":2,"method":"tools/list"}' | head -c 400
+          echo; echo "search_projects:"; curl -s -X POST $M -H "Origin: $GH" -H 'content-type: application/json' --max-time 60 -d '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"search_projects","arguments":{"query":"evaluation"}}}' | head -c 500
+          echo; echo "evil origin (expect 403):"; curl -s -o /dev/null -w '%{http_code}\n' -X POST $M -H "Origin: https://evil.example" -H 'content-type: application/json' -d '{"jsonrpc":"2.0","id":1,"method":"ping"}'
+          echo "script on jsdelivr (expect 200):"; curl -s -o /dev/null -w '%{http_code} %{size_download} bytes\n' --max-time 60 https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1.27/dist/aiconnect-elements.js
+          echo "RESULT fail=$fail"
+          exit $fail
